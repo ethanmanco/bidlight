@@ -10,12 +10,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:101926A0595|STATE, DEPARTMENT OF": {
-   "notice_id": "76e7b4998b3e4463bf6aa979f51a41c4",
+   "notice_id": "ba00170d04024c69b168dcbef113c989",
    "title": "Integrated Biometrics System/Facial Recognition",
    "deadline": "2026-12-11T21:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-21",
-   "last_sent": "2026-11-23"
+   "last_sent": "2026-12-01"
   },
   "sol:1106202612072026|GENERAL SERVICES ADMINISTRATION": {
    "notice_id": "92c1221a05ca49eb87cd904fc87d7d7b",
@@ -128,6 +128,14 @@
    "set_aside": "",
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-18"
+  },
+  "sol:36C10B26Q0436|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "1a3c70437f5b470297d91a1c031e691e",
+   "title": "DA01--VA OIT BAM Product Line Appeals Modernization - RFI",
+   "deadline": null,
+   "set_aside": "",
+   "first_sent": "2026-12-01",
+   "last_sent": "2026-12-01"
   },
   "sol:36C10B26Q0625|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "5024ec784f894e20876492987e4f9813",
@@ -273,6 +281,14 @@
    "first_sent": "2026-11-23",
    "last_sent": "2026-11-23"
   },
+  "sol:36C25727Q0117|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "59d7011a10ee494e9ad289bd66289833",
+   "title": "Etech System Software for Laundry CTX",
+   "deadline": "2026-12-10T16:00:00+00:00",
+   "set_aside": "SDVOSBC",
+   "first_sent": "2026-12-01",
+   "last_sent": "2026-12-01"
+  },
   "sol:36C25927Q0061|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "2844a59e27da407db5c5aac404bd35d7",
    "title": "AI tool for Medication Reconciliation and Clinical Review",
@@ -417,6 +433,14 @@
    "first_sent": "2026-11-23",
    "last_sent": "2026-11-23"
   },
+  "sol:DAS-RPAXXX1|ADMINISTRATIVE OFFICE OF THE US COURTS": {
+   "notice_id": "6cf74a6c11b44cd59f6d0d7c920dd24a",
+   "title": "RPA IT Planning Solution",
+   "deadline": "2026-12-15T20:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-01",
+   "last_sent": "2026-12-01"
+  },
   "sol:DISA-OTA-27-R-ICAM|DEPT OF DEFENSE": {
    "notice_id": "b1dc0f7d1e2f4525a271f894957de949",
    "title": "Area of Interest (AOI) for Next Generation Enterprise Identity, Credential, and Access Management (E-ICAM) Prototype Other Transaction (OT)",
@@ -450,12 +474,12 @@
    "last_sent": "2026-11-18"
   },
   "sol:F3G1EB6257AG01|DEPT OF DEFENSE": {
-   "notice_id": "7303861ff65e47f9bf4c5aa6fb472f0a",
+   "notice_id": "90d40fc8140248498f4cf873d9e3fd93",
    "title": "30 RS Mission Planning Software Tool (MPST)",
-   "deadline": "2026-11-30T18:00:00+00:00",
+   "deadline": "2026-12-11T18:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-17",
-   "last_sent": "2026-11-20"
+   "last_sent": "2026-12-01"
   },
   "sol:F4FTAX6320AW01|DEPT OF DEFENSE": {
    "notice_id": "e568076c88654440afea7574f2299477",
@@ -569,6 +593,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:HM047627ARGOS|DEPT OF DEFENSE": {
+   "notice_id": "1c62d271038845daab8a6fbc722f8497",
+   "title": "ARGOS RFI",
+   "deadline": "2026-12-21T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-01",
+   "last_sent": "2026-12-01"
+  },
   "sol:HS0021-26-CSO-DCSA|DEPT OF DEFENSE": {
    "notice_id": "4b4330c5ddff4b16a1e5c99449d2b8dd",
    "title": "DCSA INNOVATION GATEWAY",
@@ -602,12 +634,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:M0026427R0001|DEPT OF DEFENSE": {
-   "notice_id": "020e637fe6e94f7cbbfc781539fe0f53",
+   "notice_id": "beb656b7ca83413a980daf6f26bccd69",
    "title": "Marine Corps Education Command Information Technology Support Services",
    "deadline": "2026-12-08T15:00:00+00:00",
    "set_aside": "WOSB",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-11-19"
+   "last_sent": "2026-12-01"
   },
   "sol:N0003926R0005|DEPT OF DEFENSE": {
    "notice_id": "f8200861df5e45acbd42e749feb7d8f8",
@@ -704,6 +736,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:SPRRA2-27-R-SP09|DEPT OF DEFENSE": {
+   "notice_id": "c1b1140aa1674c6a97f541297fbee231",
+   "title": "Sole Source to DRS Sustainment Systems, Inc. | Tear Down, Inspection, and Evaluation (TIE&R) of Control Power Supply",
+   "deadline": "2026-12-15T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-01",
+   "last_sent": "2026-12-01"
   },
   "sol:TRANSCOM25CSO001|DEPT OF DEFENSE": {
    "notice_id": "497a31d9cf4a4c3e8dede8e1b9711fdd",
