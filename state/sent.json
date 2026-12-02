@@ -257,6 +257,14 @@
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-25"
   },
+  "sol:36C10B27Q0154|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "bb350d4f94a24dba87a2c5ed1209cf40",
+   "title": "DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustainment & Enhancement Services (New contract) & Optional Task (VA-27-00012010)",
+   "deadline": "2026-12-14T19:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
+  },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "0b48a6495bdb4fe5b3cb53e0b962a913",
    "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
@@ -353,6 +361,22 @@
    "first_sent": "2026-11-17",
    "last_sent": "2026-11-27"
   },
+  "sol:70RTAC26R00000007|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "2fc4214fd3754106ac745bf93a29369e",
+   "title": "DHS Network Operations Security Center (NOSC) Network, Cloud, and Cyber Services (NCCS) 2.0",
+   "deadline": "2026-12-14T19:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
+  },
+  "sol:70T01027I8403N004|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "a8a81488151842ad9408c2d2550732c9",
+   "title": "Transportation Security Administration (TSA) Online Learning Center (OLC) Learning Management System (LMS) Help Desk & Support Services",
+   "deadline": "2026-12-07T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
+  },
   "sol:70US0927RFI0002|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "64100a07b58d4f09a650f59b2f94c98a",
    "title": "Operational Video Capability (OVC) Support Services for the United States Secret Service",
@@ -384,6 +408,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
+  },
+  "sol:80NSSC27950452Q|NATIONAL AERONAUTICS AND SPACE ADMINISTRATION": {
+   "notice_id": "3ec2bb004c0b4c859d81b71b4d918a9b",
+   "title": "SIMULIA Abaqus/CAE Extended & Extended Tokens FY27",
+   "deadline": "2026-12-08T21:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
   },
   "sol:80NSSC27|NATIONAL AERONAUTICS AND SPACE ADMINISTRATION": {
    "notice_id": "97a1f3875ca14f428fc0aa32fc9eb0e9",
@@ -689,6 +721,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:N6175027R0011|DEPT OF DEFENSE": {
+   "notice_id": "e995a0a07c1a48f0b57f25ef3a508850",
+   "title": "Aviation In Service",
+   "deadline": "2027-01-12T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
+  },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
    "notice_id": "c25438bb90154fc09ca1b8f819b5ec91",
    "title": "NBSFS Facility Controls System Modernization",
@@ -784,6 +824,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
+  },
+  "sol:W912HQ27S0008|DEPT OF DEFENSE": {
+   "notice_id": "fa863c076bb14aa1a5036eff5440251c",
+   "title": "USACE Aviation Program Office - Optic Application Development and Sustainment",
+   "deadline": "2026-12-16T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-02",
+   "last_sent": "2026-12-02"
   },
   "sol:W91RUS27RA001|DEPT OF DEFENSE": {
    "notice_id": "d20ba1a90f31442483902adedabe2449",
