@@ -10,12 +10,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:101926A0595|STATE, DEPARTMENT OF": {
-   "notice_id": "ba00170d04024c69b168dcbef113c989",
+   "notice_id": "c8078d698bc647b2bd88af9b63b00817",
    "title": "Integrated Biometrics System/Facial Recognition",
    "deadline": "2026-12-11T21:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-21",
-   "last_sent": "2026-12-01"
+   "last_sent": "2026-12-03"
   },
   "sol:1106202612072026|GENERAL SERVICES ADMINISTRATION": {
    "notice_id": "92c1221a05ca49eb87cd904fc87d7d7b",
@@ -258,12 +258,12 @@
    "last_sent": "2026-11-25"
   },
   "sol:36C10B27Q0154|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "bb350d4f94a24dba87a2c5ed1209cf40",
+   "notice_id": "9f42709e18624f0e962166036c1b5abc",
    "title": "DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustainment & Enhancement Services (New contract) & Optional Task (VA-27-00012010)",
    "deadline": "2026-12-14T19:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-02"
+   "last_sent": "2026-12-03"
   },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "0b48a6495bdb4fe5b3cb53e0b962a913",
@@ -346,12 +346,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:68HERW27Q0020|ENVIRONMENTAL PROTECTION AGENCY": {
-   "notice_id": "30316c938edf4019a4b97cd8777f4e09",
-   "title": "Digital Pesticide Labeling Platform Pilot",
-   "deadline": "2026-12-08T22:00:00+00:00",
+   "notice_id": "4ab003869315453597c9a5de87948b59",
+   "title": "A--Digital Pesticide Labeling Platform Pilot",
+   "deadline": "2026-12-15T22:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-20",
-   "last_sent": "2026-11-20"
+   "last_sent": "2026-12-03"
   },
   "sol:70FA3127I00000002|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "17878c50e7734edf9371b6c03f867aa5",
@@ -392,6 +392,22 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:7571TE27Q00078|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "195e8490b262403aa36684d050b62d05",
+   "title": "Visitor Badging System (VBS) Enhancements",
+   "deadline": "2026-12-09T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
+  },
+  "sol:75H70527Q00002|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "686b77df448649d8890eb6e9537a6013",
+   "title": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit",
+   "deadline": "2026-12-16T20:00:00+00:00",
+   "set_aside": "IEE",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
   },
   "sol:75H71027Q00004|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "a256a1717dc74c16997a65128246ea88",
@@ -537,6 +553,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:FA462527Q0001|DEPT OF DEFENSE": {
+   "notice_id": "66b34bb21e5b43cfb35bad1ba5091e42",
+   "title": "Notice of Intent for Sole Source Award to Applied Research Associates, INC. for Mission Planning Support Tool Services at Whiteman AFB",
+   "deadline": "2026-12-17T19:30:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
+  },
   "sol:FA7014-27-R-PKHB07|DEPT OF DEFENSE": {
    "notice_id": "6e93d186ea9148bb9065e642bba2093d",
    "title": "FA7014-27-R-PKHB07_HAF AF A3 ALMAS_Sources Sought",
@@ -552,6 +576,22 @@
    "set_aside": "",
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-18"
+  },
+  "sol:FA800327ZD0001|DEPT OF DEFENSE": {
+   "notice_id": "4b56c2cfcaa24b19b51a40ca170c41f8",
+   "title": "Air Force Operational Medicine Information Systems (AFOMIS)",
+   "deadline": "2026-12-22T17:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
+  },
+  "sol:FA813927Q0006|DEPT OF DEFENSE": {
+   "notice_id": "aa506a7d948749ee9b861b25e018088b",
+   "title": "Polyspace Server, Client, and Access for Ada Software Code",
+   "deadline": "2026-12-09T21:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
   },
   "sol:FA822227QVXG1|DEPT OF DEFENSE": {
    "notice_id": "2c15129c4e7a42b59cbfcb7ac07c98c9",
@@ -713,6 +753,14 @@
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
   },
+  "sol:N0018927QW044|DEPT OF DEFENSE": {
+   "notice_id": "a6d41caee0984d11904a1d9b30b588da",
+   "title": "SolarWinds Training and Configuration Support Services",
+   "deadline": "2026-12-08T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
+  },
   "sol:N5523627Q0003|DEPT OF DEFENSE": {
    "notice_id": "124944b303b44bba8d235378eb2c7bfb",
    "title": "SOLICITATION_SERVICENOW STAFF AUGMENTATION SERVICES",
@@ -722,12 +770,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:N6175027R0011|DEPT OF DEFENSE": {
-   "notice_id": "e995a0a07c1a48f0b57f25ef3a508850",
+   "notice_id": "d60c93fa710e4c2bb28c25cd7fba9a35",
    "title": "Aviation In Service",
    "deadline": "2027-01-12T22:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-02"
+   "last_sent": "2026-12-03"
   },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
    "notice_id": "c25438bb90154fc09ca1b8f819b5ec91",
@@ -776,6 +824,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:SPRPA127RWJ01|DEPT OF DEFENSE": {
+   "notice_id": "cebc9df2efed4c25a2ed0d51411c3053",
+   "title": "SPRPA127RWJ01 Synopsis/Solicitation",
+   "deadline": "2026-12-18T20:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-03",
+   "last_sent": "2026-12-03"
   },
   "sol:SPRRA2-27-R-SP09|DEPT OF DEFENSE": {
    "notice_id": "c1b1140aa1674c6a97f541297fbee231",
@@ -826,12 +882,12 @@
    "last_sent": "2026-11-19"
   },
   "sol:W912HQ27S0008|DEPT OF DEFENSE": {
-   "notice_id": "fa863c076bb14aa1a5036eff5440251c",
+   "notice_id": "224e795a23c547338e5b1c7c18ea0094",
    "title": "USACE Aviation Program Office - Optic Application Development and Sustainment",
    "deadline": "2026-12-16T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-02"
+   "last_sent": "2026-12-03"
   },
   "sol:W91RUS27RA001|DEPT OF DEFENSE": {
    "notice_id": "d20ba1a90f31442483902adedabe2449",
