@@ -81,6 +81,14 @@
    "first_sent": "2026-11-17",
    "last_sent": "2026-11-23"
   },
+  "sol:140RR027Q0070|INTERIOR, DEPARTMENT OF THE": {
+   "notice_id": "1312571674a04a8bb9ecf51cc649a828",
+   "title": "7A--Waterfall Renewal 2027",
+   "deadline": "2026-12-14T18:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
   "sol:15DDHQ-27-RFI-FABT02|JUSTICE, DEPARTMENT OF": {
    "notice_id": "f3142a61940f44bea4117d2d2bae91fd",
    "title": "Fountainhead",
@@ -193,6 +201,14 @@
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
   },
+  "sol:36C10B27Q0132|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "ac1c7bed7e6c4237b97933076f8a8aec",
+   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254)",
+   "deadline": "2026-12-11T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
   "sol:36C10B27Q0134|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b82d2efe145b4ca68c01a597a0fa130c",
    "title": "DE01--Enterprise Service Desk (ESD) Managed Services (VA-27-00019920)",
@@ -266,12 +282,12 @@
    "last_sent": "2026-12-03"
   },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "0b48a6495bdb4fe5b3cb53e0b962a913",
-   "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
-   "deadline": "2026-12-09T15:00:00+00:00",
+   "notice_id": "24eb03e16d084f5a87ff540ab63d9abe",
+   "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
+   "deadline": "2027-01-06T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-11-17"
+   "last_sent": "2026-12-04"
   },
   "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
@@ -312,6 +328,14 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:36C26027Q0155|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "12bfd76fffd947eb870e330309d2cad9",
+   "title": "DA01--V20 Federal EHR Integration for existing Methasoft software",
+   "deadline": "2026-12-09T23:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
   },
   "sol:36C26227Q0139|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "156fef93406e495486eb1d4e805bb675",
@@ -473,6 +497,14 @@
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
   },
+  "sol:BIOPEDEXIT_2026|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "bce0bd5da7f14aedbd6baa58f6c6faa2",
+   "title": "Biometric Pedestrian Exit 2026",
+   "deadline": "2026-12-31T19:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
   "sol:CORHQ-26-Q-0369|FEDERAL DEPOSIT INSURANCE CORPORATION": {
    "notice_id": "268d6a6711684f0c984a5affb37f0d95",
    "title": "FedRAMP Webex Subscription Maintenance",
@@ -522,12 +554,12 @@
    "last_sent": "2026-11-18"
   },
   "sol:F3G1EB6257AG01|DEPT OF DEFENSE": {
-   "notice_id": "90d40fc8140248498f4cf873d9e3fd93",
+   "notice_id": "6a73c84a50ec45f89e53e4e840f14b6f",
    "title": "30 RS Mission Planning Software Tool (MPST)",
-   "deadline": "2026-12-11T18:00:00+00:00",
+   "deadline": "2026-12-15T18:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-17",
-   "last_sent": "2026-12-01"
+   "last_sent": "2026-12-04"
   },
   "sol:F4FTAX6320AW01|DEPT OF DEFENSE": {
    "notice_id": "e568076c88654440afea7574f2299477",
@@ -560,6 +592,14 @@
    "set_aside": "",
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
+  },
+  "sol:FA486127Q0007|DEPT OF DEFENSE": {
+   "notice_id": "fcb5e2aa5e0549d98d05cf584db830f8",
+   "title": "526 IS MACE Software",
+   "deadline": "2026-12-10T18:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
   },
   "sol:FA7014-27-R-PKHB07|DEPT OF DEFENSE": {
    "notice_id": "6e93d186ea9148bb9065e642bba2093d",
@@ -608,6 +648,14 @@
    "set_aside": "",
    "first_sent": "2026-11-23",
    "last_sent": "2026-11-23"
+  },
+  "sol:FA830727RB010|DEPT OF DEFENSE": {
+   "notice_id": "d23c568a4578471da40a36cad8f22902",
+   "title": "Notice of Proposed Contract Action/Notice of Intent to Sole Source Platform One Party Bus Bridge 3",
+   "deadline": "2026-12-19T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
   },
   "sol:FA8612_RFI_AMCM_2027_0001|DEPT OF DEFENSE": {
    "notice_id": "1398a352e7a844f998eeeb7e2c9e3f57",
@@ -689,6 +737,14 @@
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
   },
+  "sol:JT101320261102|DEPT OF DEFENSE": {
+   "notice_id": "9ce007d3ceb841368b9269968d60f5a7",
+   "title": "Office of the Under Secretary of War, Comptroller CXE Tool Maintenance Contract",
+   "deadline": "2026-12-10T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
   "sol:LOGFIN26|DEPT OF DEFENSE": {
    "notice_id": "4c21fb33e5ad4c3aa309281d54aa929b",
    "title": "Modernization of Logistics and Finance Business Systems (PM LOG?FIN formerly EBS?C) – Open and Continuous Call for Solutions (CFS)",
@@ -713,6 +769,22 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-12-01"
   },
+  "sol:N0002427R0202|DEPT OF DEFENSE": {
+   "notice_id": "3e818f9c7b6f48b2a335681131d39397",
+   "title": "Computer Optimized Batch Reconciliation Application (COBRA) Services",
+   "deadline": "2027-01-05T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
+  "sol:N0003027R3003|DEPT OF DEFENSE": {
+   "notice_id": "79f46bc59cd248fca4b329d041fbea45",
+   "title": "2027 Mission Assurance and Security Vulnerability Mitigation Support Services",
+   "deadline": "2026-12-10T21:00:00+00:00",
+   "set_aside": "WOSB",
+   "first_sent": "2026-12-04",
+   "last_sent": "2026-12-04"
+  },
   "sol:N0003926R0005|DEPT OF DEFENSE": {
    "notice_id": "f8200861df5e45acbd42e749feb7d8f8",
    "title": "STANDARD LABOR DATA COLLECTION AND DISTRIBUTION APPLICATION (SLDCADA) REQUEST FOR PROPOSAL",
@@ -722,12 +794,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:N0003927RM002|DEPT OF DEFENSE": {
-   "notice_id": "db8203e048e448d4b21fd62e7ec32337",
+   "notice_id": "d75605a421484cc2b2023801c83aa098",
    "title": "Solicitation - N0003927RM002: NILE ISS 6 Engineering Services",
-   "deadline": "2026-12-17T20:00:00+00:00",
+   "deadline": "2027-01-07T20:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-18",
-   "last_sent": "2026-11-21"
+   "last_sent": "2026-12-04"
   },
   "sol:N0017327Q1301411360A|DEPT OF DEFENSE": {
    "notice_id": "f452d8c942ca48fe85e6cae9a05a8967",
@@ -882,12 +954,12 @@
    "last_sent": "2026-11-19"
   },
   "sol:W912HQ27S0008|DEPT OF DEFENSE": {
-   "notice_id": "224e795a23c547338e5b1c7c18ea0094",
+   "notice_id": "0f4054435b29403f976e76e73f13ca17",
    "title": "USACE Aviation Program Office - Optic Application Development and Sustainment",
    "deadline": "2026-12-16T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-03"
+   "last_sent": "2026-12-04"
   },
   "sol:W91RUS27RA001|DEPT OF DEFENSE": {
    "notice_id": "d20ba1a90f31442483902adedabe2449",
