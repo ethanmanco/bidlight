@@ -203,11 +203,11 @@
   },
   "sol:36C10B27Q0132|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "ac1c7bed7e6c4237b97933076f8a8aec",
-   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254)",
+   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)",
    "deadline": "2026-12-11T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-04",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-05"
   },
   "sol:36C10B27Q0134|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b82d2efe145b4ca68c01a597a0fa130c",
@@ -720,6 +720,14 @@
    "set_aside": "",
    "first_sent": "2026-12-01",
    "last_sent": "2026-12-01"
+  },
+  "sol:HM047627R0002-SHIELD_2-0|DEPT OF DEFENSE": {
+   "notice_id": "2023b894b3dd424eb4bc906d3b3244a5",
+   "title": "RFP Release Notice: SHIELD 2.0",
+   "deadline": "2027-01-15T18:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-05",
+   "last_sent": "2026-12-05"
   },
   "sol:HS0021-26-CSO-DCSA|DEPT OF DEFENSE": {
    "notice_id": "4b4330c5ddff4b16a1e5c99449d2b8dd",
