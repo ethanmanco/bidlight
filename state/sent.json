@@ -202,12 +202,12 @@
    "last_sent": "2026-11-19"
   },
   "sol:36C10B27Q0132|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "ac1c7bed7e6c4237b97933076f8a8aec",
-   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)",
-   "deadline": "2026-12-11T15:00:00+00:00",
+   "notice_id": "2625cc3b56c4412ab2baa9a3af5b71d0",
+   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254)",
+   "deadline": "2026-12-17T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-04",
-   "last_sent": "2026-12-05"
+   "last_sent": "2026-12-08"
   },
   "sol:36C10B27Q0134|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b82d2efe145b4ca68c01a597a0fa130c",
@@ -472,6 +472,14 @@
    "set_aside": "",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
+  },
+  "sol:95476727R1207|UNITED STATES HOLOCAUST MEMORIAL MUSEUM": {
+   "notice_id": "b6d8141da33a4503bffd01e6ba534c3c",
+   "title": "PeopleSoft Operations and Maintenance",
+   "deadline": "2027-01-08T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
   },
   "sol:ACQ_SI_DOP|DEPT OF DEFENSE": {
    "notice_id": "6d64f1dce5f3423f97553a6f5a9874e0",
@@ -802,12 +810,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:N0003927RM002|DEPT OF DEFENSE": {
-   "notice_id": "d75605a421484cc2b2023801c83aa098",
+   "notice_id": "618e015efe754ceabb39d7aa5c05a5cc",
    "title": "Solicitation - N0003927RM002: NILE ISS 6 Engineering Services",
    "deadline": "2027-01-07T20:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-18",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-08"
   },
   "sol:N0017327Q1301411360A|DEPT OF DEFENSE": {
    "notice_id": "f452d8c942ca48fe85e6cae9a05a8967",
