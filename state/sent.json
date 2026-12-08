@@ -33,6 +33,14 @@
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-18"
   },
+  "sol:1240LT27Q0037|AGRICULTURE, DEPARTMENT OF": {
+   "notice_id": "a30801bbc4ca4d518a1767c6b7d58fbe",
+   "title": "Boise National Forest Lowman Office Accessibility Upgrades",
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
   "sol:12760427Q0008|AGRICULTURE, DEPARTMENT OF": {
    "notice_id": "68dee4b83f094c06bfa9c2aaacb46e5f",
    "title": "Lectra Gerber AccuMark Software",
@@ -82,12 +90,12 @@
    "last_sent": "2026-11-23"
   },
   "sol:140RR027Q0070|INTERIOR, DEPARTMENT OF THE": {
-   "notice_id": "1312571674a04a8bb9ecf51cc649a828",
+   "notice_id": "24a746170fac4ca3904adff6c6cbbf8c",
    "title": "7A--Waterfall Renewal 2027",
    "deadline": "2026-12-14T18:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-04",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-08"
   },
   "sol:15DDHQ-27-RFI-FABT02|JUSTICE, DEPARTMENT OF": {
    "notice_id": "f3142a61940f44bea4117d2d2bae91fd",
@@ -203,7 +211,7 @@
   },
   "sol:36C10B27Q0132|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "2625cc3b56c4412ab2baa9a3af5b71d0",
-   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform  (VA-27-00023254)",
+   "title": "R617--(RFI Action):Enterprise Dental Clinical Record Platform (VA-27-00023254)",
    "deadline": "2026-12-17T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-04",
@@ -281,6 +289,22 @@
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-03"
   },
+  "sol:36C10B27Q0168|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "d552e20c9c1743c08df2136ba3f9a7b9",
+   "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support  Services (DaaS) (VA-27-00008489)",
+   "deadline": "2026-12-31T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
+  "sol:36C10B27Q0173|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "2c626eae9e034764866250f63d396689",
+   "title": "DB01--RFI - Support for VA Enterprise Multi-Linux Management",
+   "deadline": "2026-12-18T18:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "24eb03e16d084f5a87ff540ab63d9abe",
    "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
@@ -353,6 +377,14 @@
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
   },
+  "sol:6200000239|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "53ed5279944f4c65a6813e4d699a6762",
+   "title": "DMP Direct - Entre Licensing and Support",
+   "deadline": "2026-12-14T16:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
   "sol:622673683|DEPT OF DEFENSE": {
    "notice_id": "86e6a2f4c5054d13894305d920d3b9e7",
    "title": "Department of Defense Secure Access File Exchange Modernization",
@@ -392,6 +424,14 @@
    "set_aside": "",
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-02"
+  },
+  "sol:70SBUR27I00000004|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "04b6f9be76a24c9f9fa3d140d6878df5",
+   "title": "Application Platform Enterprise eXcellence (APEX)",
+   "deadline": "2027-01-08T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
   },
   "sol:70T01027I8403N004|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "a8a81488151842ad9408c2d2550732c9",
@@ -713,6 +753,22 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:HHS-ONS-27-SSN-1|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "3813d57eef5b40f19f57fdeebeeb6056",
+   "title": "Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms – AV/VTC Systems",
+   "deadline": "2026-12-23T21:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
+  "sol:HM0476-AGIS-BRIDGE|DEPT OF DEFENSE": {
+   "notice_id": "af97c6b0d9de4937a32f06acc9aa46c7",
+   "title": "Notice of Intent to Sole Source the AGIS Bridge Contract",
+   "deadline": "2026-12-24T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
   "sol:HM047627-MERCURY|DEPT OF DEFENSE": {
    "notice_id": "7714b6b4d23f4626b58cbda748f91db7",
    "title": "Mercury Draft Solicitation",
@@ -865,6 +921,14 @@
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-03"
   },
+  "sol:N6523627Q0061|DEPT OF DEFENSE": {
+   "notice_id": "58067ab5c6854aa294d24fb0f5bac06a",
+   "title": "GEO Jobe - Backup My Org Software Renewal",
+   "deadline": "2026-12-15T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
+  },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
    "notice_id": "c25438bb90154fc09ca1b8f819b5ec91",
    "title": "NBSFS Facility Controls System Modernization",
@@ -896,6 +960,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
+  },
+  "sol:RFI_DLP_DRM_08122026|GENERAL SERVICES ADMINISTRATION": {
+   "notice_id": "d183f832171c4db697ad52ee6f2ade25",
+   "title": "REQUEST FOR INFORMATION (RFI) / SOURCES SOUGHT (SS) NOTICE FOR DATA RIGHTS MANAGEMENT(DRM) and DATA LOSS PREVENTION(DLP)",
+   "deadline": "2027-01-11T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
   },
   "sol:SCARS|DEPT OF DEFENSE": {
    "notice_id": "aba5c75a5ca941b1b176ccc5a8c51a4e",
@@ -952,6 +1024,14 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:W911KF-27-S-A001|DEPT OF DEFENSE": {
+   "notice_id": "13ef952e621e4e2b85fdd590e3110bed",
+   "title": "Postage Meter Software/Service",
+   "deadline": "2026-12-17T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-08",
+   "last_sent": "2026-12-08"
   },
   "sol:W912CN27QA014|DEPT OF DEFENSE": {
    "notice_id": "a67b085ef1d64513a0ddf80426b1dda6",
