@@ -291,11 +291,11 @@
   },
   "sol:36C10B27Q0168|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "d552e20c9c1743c08df2136ba3f9a7b9",
-   "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support  Services (DaaS) (VA-27-00008489)",
+   "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
    "deadline": "2026-12-31T22:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-08",
-   "last_sent": "2026-12-08"
+   "last_sent": "2026-12-10"
   },
   "sol:36C10B27Q0173|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "2c626eae9e034764866250f63d396689",
@@ -402,12 +402,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:68HERW27Q0020|ENVIRONMENTAL PROTECTION AGENCY": {
-   "notice_id": "4ab003869315453597c9a5de87948b59",
+   "notice_id": "b55ae4dc45b747709d73dc52869e1cfc",
    "title": "A--Digital Pesticide Labeling Platform Pilot",
-   "deadline": "2026-12-15T22:00:00+00:00",
+   "deadline": "2026-12-17T22:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-20",
-   "last_sent": "2026-12-03"
+   "last_sent": "2026-12-10"
   },
   "sol:70FA3127I00000002|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "17878c50e7734edf9371b6c03f867aa5",
@@ -474,12 +474,20 @@
    "last_sent": "2026-12-03"
   },
   "sol:75H71027Q00004|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
-   "notice_id": "a256a1717dc74c16997a65128246ea88",
+   "notice_id": "575a28b1145049d28063ab7ed5d14456",
    "title": "Pharmacy Patient Workflow Tracking System",
-   "deadline": "2026-12-09T21:00:00+00:00",
+   "deadline": "2026-12-18T21:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-20",
-   "last_sent": "2026-11-26"
+   "last_sent": "2026-12-10"
+  },
+  "sol:75N98027Q00137|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "4d17aea553b44bb9998d5dcaedd8b854",
+   "title": "Formulatrix Hardware and Software Maintenance and Support",
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-10",
+   "last_sent": "2026-12-10"
   },
   "sol:80JSC026ORBIT|NATIONAL AERONAUTICS AND SPACE ADMINISTRATION": {
    "notice_id": "b8ca2ef21ff84da8a77c2870afdf450e",
@@ -561,6 +569,14 @@
    "first_sent": "2026-11-23",
    "last_sent": "2026-11-23"
   },
+  "sol:CORHQ-26-Q-0453|FEDERAL DEPOSIT INSURANCE CORPORATION": {
+   "notice_id": "f360df7b74e14eb8a76675b76f54a234",
+   "title": "Fire Eye Trellix Subscription Maintenance",
+   "deadline": "2026-12-28T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-10",
+   "last_sent": "2026-12-10"
+  },
   "sol:DAS-RPAXXX1|ADMINISTRATIVE OFFICE OF THE US COURTS": {
    "notice_id": "6cf74a6c11b44cd59f6d0d7c920dd24a",
    "title": "RPA IT Planning Solution",
@@ -641,6 +657,14 @@
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
   },
+  "sol:FA481427Q0007|DEPT OF DEFENSE": {
+   "notice_id": "7a8a4e1fddee4336a5b654c298711c47",
+   "title": "Access to the NCIC (National Crime Information Center)",
+   "deadline": "2026-12-24T14:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-10",
+   "last_sent": "2026-12-10"
+  },
   "sol:FA486127Q0007|DEPT OF DEFENSE": {
    "notice_id": "fcb5e2aa5e0549d98d05cf584db830f8",
    "title": "526 IS MACE Software",
@@ -714,12 +738,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:FA8771-26-S-C0001|DEPT OF DEFENSE": {
-   "notice_id": "869163d6ed1a4170a60809a62fd28458",
+   "notice_id": "4a10c9f2e2cf4732affc0f4f68d1c938",
    "title": "Department of the Air Force Business and Enterprise Systems (BES) Commercial Solutions Opening (CSO)",
    "deadline": null,
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-11-23"
+   "last_sent": "2026-12-10"
   },
   "sol:FA940127Q0001|DEPT OF DEFENSE": {
    "notice_id": "3781b6c27eaa4938842fe44217964d14",
@@ -793,6 +817,14 @@
    "first_sent": "2026-12-05",
    "last_sent": "2026-12-05"
   },
+  "sol:HM047627TERRATIDE|DEPT OF DEFENSE": {
+   "notice_id": "6bbfbbc17d8d4601901210b32429f723",
+   "title": "TerraTide RFI",
+   "deadline": "2026-12-23T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-10",
+   "last_sent": "2026-12-10"
+  },
   "sol:HS0021-26-CSO-DCSA|DEPT OF DEFENSE": {
    "notice_id": "4b4330c5ddff4b16a1e5c99449d2b8dd",
    "title": "DCSA INNOVATION GATEWAY",
@@ -842,12 +874,12 @@
    "last_sent": "2026-12-01"
   },
   "sol:N0002427R0202|DEPT OF DEFENSE": {
-   "notice_id": "3e818f9c7b6f48b2a335681131d39397",
+   "notice_id": "e8bbb55d57c841eba90829e25ef163de",
    "title": "Computer Optimized Batch Reconciliation Application (COBRA) Services",
    "deadline": "2027-01-05T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-04",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-10"
   },
   "sol:N0003027R3003|DEPT OF DEFENSE": {
    "notice_id": "79f46bc59cd248fca4b329d041fbea45",
