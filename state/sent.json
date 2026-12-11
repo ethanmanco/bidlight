@@ -289,6 +289,14 @@
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-03"
   },
+  "sol:36C10B27Q0157|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "1f1fc3abcf194fe88aa33846afd69f80",
+   "title": "DA10--Privileged Access Management Tool (NEXT GEN PAM) - RFI via sam.gov (VA-27-00019703)",
+   "deadline": "2027-01-04T18:00:00+00:00",
+   "set_aside": "SDVOSBC",
+   "first_sent": "2026-12-11",
+   "last_sent": "2026-12-11"
+  },
   "sol:36C10B27Q0168|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "d552e20c9c1743c08df2136ba3f9a7b9",
    "title": "R799--National Cemetery Administration (NCA) Nationwide IT Support Services (DaaS) (VA-27-00008489)",
@@ -937,6 +945,14 @@
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
   },
+  "sol:N4215827QC009|DEPT OF DEFENSE": {
+   "notice_id": "5b13963147694a2e89b6aeb73579d481",
+   "title": "Radioactive Liquid Waste Processing Process Controls Replacement (PLC Upgrade)",
+   "deadline": "2027-02-03T14:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-11",
+   "last_sent": "2026-12-11"
+  },
   "sol:N5523627Q0003|DEPT OF DEFENSE": {
    "notice_id": "124944b303b44bba8d235378eb2c7bfb",
    "title": "SOLICITATION_SERVICENOW STAFF AUGMENTATION SERVICES",
@@ -962,12 +978,12 @@
    "last_sent": "2026-12-08"
   },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
-   "notice_id": "c25438bb90154fc09ca1b8f819b5ec91",
+   "notice_id": "d249e5ef7d6a441599b4454f043f0b37",
    "title": "NBSFS Facility Controls System Modernization",
    "deadline": "2027-01-15T16:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-17",
-   "last_sent": "2026-11-17"
+   "last_sent": "2026-12-11"
   },
   "sol:NGA-SRW|DEPT OF DEFENSE": {
    "notice_id": "8265614e333744cb9145d6e1340483f8",
@@ -992,6 +1008,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
+  },
+  "sol:REQUIREMENTS-27-0193|COMMERCE, DEPARTMENT OF": {
+   "notice_id": "de021c532bc84e39b29a954f5863699e",
+   "title": "Combined RFI/Sources Sought: ASW Software Maintenance, Engineering & Integration Support",
+   "deadline": "2026-12-17T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-11",
+   "last_sent": "2026-12-11"
   },
   "sol:RFI_DLP_DRM_08122026|GENERAL SERVICES ADMINISTRATION": {
    "notice_id": "d183f832171c4db697ad52ee6f2ade25",
@@ -1042,12 +1066,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:W50NH9-26-S-0001|DEPT OF DEFENSE": {
-   "notice_id": "a82643b5b55b4e6bb5b030348282eb7e",
+   "notice_id": "4d369aa76b8c4a228716dd420f68f8d6",
    "title": "AIE-ITS CSO",
    "deadline": "2027-09-11T21:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-11-20"
+   "last_sent": "2026-12-11"
   },
   "sol:W906ZL27RA001|DEPT OF DEFENSE": {
    "notice_id": "7aba6034a12643f1ac8ec5ed23bafcca",
@@ -1082,12 +1106,12 @@
    "last_sent": "2026-11-19"
   },
   "sol:W912HQ27S0008|DEPT OF DEFENSE": {
-   "notice_id": "0f4054435b29403f976e76e73f13ca17",
+   "notice_id": "138dd925c0a8479bac5094a65782b9fe",
    "title": "USACE Aviation Program Office - Optic Application Development and Sustainment",
    "deadline": "2026-12-16T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-11"
   },
   "sol:W91RUS27RA001|DEPT OF DEFENSE": {
    "notice_id": "d20ba1a90f31442483902adedabe2449",
