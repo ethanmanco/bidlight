@@ -313,6 +313,14 @@
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-08"
   },
+  "sol:36C10B27Q0184|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "1242388536ce4cf299afb3a5f3345e5e",
+   "title": "DA10--Experience Measurement Software-as-a-Service (SaaS) Veteran Signals (VSignals)",
+   "deadline": "2026-12-18T18:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-12",
+   "last_sent": "2026-12-12"
+  },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "24eb03e16d084f5a87ff540ab63d9abe",
    "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
@@ -338,12 +346,12 @@
    "last_sent": "2026-11-23"
   },
   "sol:36C25727Q0117|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "59d7011a10ee494e9ad289bd66289833",
+   "notice_id": "217da09241d24182adbefabf58ecf971",
    "title": "Etech System Software for Laundry CTX",
-   "deadline": "2026-12-10T16:00:00+00:00",
+   "deadline": "2027-01-07T16:00:00+00:00",
    "set_aside": "SDVOSBC",
    "first_sent": "2026-12-01",
-   "last_sent": "2026-12-01"
+   "last_sent": "2026-12-12"
   },
   "sol:36C25927Q0061|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "2844a59e27da407db5c5aac404bd35d7",
@@ -536,6 +544,14 @@
    "set_aside": "",
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-08"
+  },
+  "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
+   "notice_id": "9b4784a59f2b471f9ee467f42a43ee8f",
+   "title": "Total Channel Updates",
+   "deadline": null,
+   "set_aside": "SBA",
+   "first_sent": "2026-12-12",
+   "last_sent": "2026-12-12"
   },
   "sol:ACQ_SI_DOP|DEPT OF DEFENSE": {
    "notice_id": "6d64f1dce5f3423f97553a6f5a9874e0",
@@ -937,6 +953,14 @@
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
   },
+  "sol:N0017827Q6629|DEPT OF DEFENSE": {
+   "notice_id": "3a5605ba72274371b3c6b4450d26f77b",
+   "title": "PowerWorld Software Maintenance Renewal",
+   "deadline": "2026-12-18T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-12",
+   "last_sent": "2026-12-12"
+  },
   "sol:N0018927QW044|DEPT OF DEFENSE": {
    "notice_id": "a6d41caee0984d11904a1d9b30b588da",
    "title": "SolarWinds Training and Configuration Support Services",
@@ -978,12 +1002,12 @@
    "last_sent": "2026-12-08"
   },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
-   "notice_id": "d249e5ef7d6a441599b4454f043f0b37",
+   "notice_id": "088f6208369a47eab0333e156503ed04",
    "title": "NBSFS Facility Controls System Modernization",
    "deadline": "2027-01-15T16:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-17",
-   "last_sent": "2026-12-11"
+   "last_sent": "2026-12-12"
   },
   "sol:NGA-SRW|DEPT OF DEFENSE": {
    "notice_id": "8265614e333744cb9145d6e1340483f8",
