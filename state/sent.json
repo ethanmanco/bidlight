@@ -482,12 +482,12 @@
    "last_sent": "2026-12-03"
   },
   "sol:75H70527Q00002|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
-   "notice_id": "686b77df448649d8890eb6e9537a6013",
+   "notice_id": "1f0a1dc016814553aaf7929a3aa01b7f",
    "title": "Resource Patient Management System (RPMS) Services for the Red Lake Service Unit",
-   "deadline": "2026-12-16T20:00:00+00:00",
+   "deadline": "2026-12-21T20:00:00+00:00",
    "set_aside": "IEE",
    "first_sent": "2026-12-03",
-   "last_sent": "2026-12-03"
+   "last_sent": "2026-12-15"
   },
   "sol:75H71027Q00004|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "575a28b1145049d28063ab7ed5d14456",
@@ -546,12 +546,12 @@
    "last_sent": "2026-12-08"
   },
   "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
-   "notice_id": "9b4784a59f2b471f9ee467f42a43ee8f",
+   "notice_id": "ed1183ea98274fa58b95923fd7058c9f",
    "title": "Total Channel Updates",
-   "deadline": null,
+   "deadline": "2026-12-31T04:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-12",
-   "last_sent": "2026-12-12"
+   "last_sent": "2026-12-15"
   },
   "sol:ACQ_SI_DOP|DEPT OF DEFENSE": {
    "notice_id": "6d64f1dce5f3423f97553a6f5a9874e0",
@@ -865,6 +865,14 @@
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
   },
+  "sol:IHS1532098|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "74239d963e9048628eb21ba3d5714dec",
+   "title": "80 Wireless Barcode Medication Administration (BCMA)-ready barcode scanners",
+   "deadline": "2026-12-21T21:00:00+00:00",
+   "set_aside": "ISBEE",
+   "first_sent": "2026-12-15",
+   "last_sent": "2026-12-15"
+  },
   "sol:JT101320261102|DEPT OF DEFENSE": {
    "notice_id": "9ce007d3ceb841368b9269968d60f5a7",
    "title": "Office of the Under Secretary of War, Comptroller CXE Tool Maintenance Contract",
@@ -1017,6 +1025,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-23"
   },
+  "sol:NIH-OFM-FY27-SS-001|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "6b7fc84150044c18bac08c7f1d2df9f5",
+   "title": "NIH Office of Financial Management Systems and Operational Support",
+   "deadline": "2026-12-21T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-15",
+   "last_sent": "2026-12-15"
+  },
   "sol:PANRSA27P000001|DEPT OF DEFENSE": {
    "notice_id": "d42cc82803064a10a68625d59c824d29",
    "title": "Enterprise Information Technology Support Services (ITSS)",
@@ -1064,6 +1080,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:SP470927Q0002|DEPT OF DEFENSE": {
+   "notice_id": "b3c7145ec7174d749a232384a3b17294",
+   "title": "Operational Energy Applications (OEA)",
+   "deadline": "2027-01-14T07:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-15",
+   "last_sent": "2026-12-15"
   },
   "sol:SPRPA127RWJ01|DEPT OF DEFENSE": {
    "notice_id": "cebc9df2efed4c25a2ed0d51411c3053",
@@ -1122,12 +1146,12 @@
    "last_sent": "2026-11-18"
   },
   "sol:W912CN27RA005|DEPT OF DEFENSE": {
-   "notice_id": "ae089f6c856e4a34b2b9e812479e63e4",
+   "notice_id": "74fdd03aa46842bf85150c975c080211",
    "title": "MULTIPLE AWARD LAN/DLAN SIPR-NIPR BPA",
-   "deadline": "2026-12-19T09:59:00+00:00",
+   "deadline": null,
    "set_aside": "SBA",
    "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
+   "last_sent": "2026-12-15"
   },
   "sol:W912HQ27S0008|DEPT OF DEFENSE": {
    "notice_id": "138dd925c0a8479bac5094a65782b9fe",
