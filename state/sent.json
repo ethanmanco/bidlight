@@ -322,12 +322,12 @@
    "last_sent": "2026-12-12"
   },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "24eb03e16d084f5a87ff540ab63d9abe",
-   "title": "DA10--VA Enterprise Imaging Initiative - Radiology and Cardiology PACS (VA-26-00048699)",
+   "notice_id": "b13a235a016746a0a91fef1181997672",
+   "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging    System",
    "deadline": "2027-01-06T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-12-04"
+   "last_sent": "2026-12-16"
   },
   "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
@@ -376,6 +376,14 @@
    "set_aside": "",
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-04"
+  },
+  "sol:36C26027Q0174|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "28c0fdf263114faaa9080a40ac1c32c2",
+   "title": "VISN 20 Methasoft Software Federal EHR Integration Services",
+   "deadline": "2026-12-22T23:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
   },
   "sol:36C26027Q0178|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "86070b59c0684db58e1fcb71c67c8883",
@@ -554,12 +562,20 @@
    "last_sent": "2026-12-08"
   },
   "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
-   "notice_id": "ed1183ea98274fa58b95923fd7058c9f",
+   "notice_id": "e5b97b8fedf64bd382c2ae11706f9a74",
    "title": "Total Channel Updates",
    "deadline": "2026-12-31T04:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-12",
-   "last_sent": "2026-12-15"
+   "last_sent": "2026-12-16"
+  },
+  "sol:A032386|DEPT OF DEFENSE": {
+   "notice_id": "1588473bc4854d1eb548abb5cca1b2a3",
+   "title": "ROC Programming Services",
+   "deadline": "2027-01-13T18:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
   },
   "sol:ACQ_SI_DOP|DEPT OF DEFENSE": {
    "notice_id": "6d64f1dce5f3423f97553a6f5a9874e0",
@@ -592,6 +608,22 @@
    "set_aside": "",
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-04"
+  },
+  "sol:BN-ATF-00001|DEPT OF DEFENSE": {
+   "notice_id": "34b9eb098ccc4c739772476679e33aea",
+   "title": "Battle Management, Command, Control, Communications, and Space Intelligence (BMC3I) Autonomous Tactical Fabric (ATF) Request for Information",
+   "deadline": "2027-01-30T01:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
+  },
+  "sol:BN-ATF-0002|DEPT OF DEFENSE": {
+   "notice_id": "5e6c2baa163b4a768fd7f0f23aa80afa",
+   "title": "Top Secret Combined Space Operation (CSpO) Network Request for Information",
+   "deadline": "2027-01-30T01:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
   },
   "sol:CORHQ-26-Q-0369|FEDERAL DEPOSIT INSURANCE CORPORATION": {
    "notice_id": "268d6a6711684f0c984a5affb37f0d95",
@@ -864,6 +896,14 @@
    "set_aside": "",
    "first_sent": "2026-12-10",
    "last_sent": "2026-12-10"
+  },
+  "sol:HQ003427RE003|DEPT OF DEFENSE": {
+   "notice_id": "09925e35bf3d4f42bf77ef9b021a4238",
+   "title": "Enterprise Visibility and Management of Operating and Support Cost (EVAMOSC) Support Services",
+   "deadline": "2027-01-15T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
   },
   "sol:HS0021-26-CSO-DCSA|DEPT OF DEFENSE": {
    "notice_id": "4b4330c5ddff4b16a1e5c99449d2b8dd",
