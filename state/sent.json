@@ -377,6 +377,14 @@
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-04"
   },
+  "sol:36C26027Q0178|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "86070b59c0684db58e1fcb71c67c8883",
+   "title": "DA10--Sources Sought - Medtronic PillCam Software EHR Integration",
+   "deadline": "2026-12-21T23:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
+  },
   "sol:36C26227Q0139|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "156fef93406e495486eb1d4e805bb675",
    "title": "6515--PYXIS IV PREP",
@@ -753,6 +761,14 @@
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-04"
   },
+  "sol:FA857127Q0033|DEPT OF DEFENSE": {
+   "notice_id": "e61e6db46bdd4a07a1c925979b499333",
+   "title": "ICAM Annual Software Maintenance Package Renewal FY27",
+   "deadline": "2026-12-23T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
+  },
   "sol:FA8612_RFI_AMCM_2027_0001|DEPT OF DEFENSE": {
    "notice_id": "1398a352e7a844f998eeeb7e2c9e3f57",
    "title": "Automated Mission Communication Manager Request for Information (RFI)",
@@ -865,6 +881,14 @@
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
   },
+  "sol:IHS1532098_SB|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "512913418f03495e91fe55d2748536f4",
+   "title": "80 Wireless Barcode Medication Administration (BCMA)-ready barcode scanners",
+   "deadline": "2026-12-21T20:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
+  },
   "sol:IHS1532098|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "74239d963e9048628eb21ba3d5714dec",
    "title": "80 Wireless Barcode Medication Administration (BCMA)-ready barcode scanners",
@@ -962,12 +986,12 @@
    "last_sent": "2026-11-25"
   },
   "sol:N0017827Q6629|DEPT OF DEFENSE": {
-   "notice_id": "3a5605ba72274371b3c6b4450d26f77b",
+   "notice_id": "3fe0a16f22b74d6696cdcfc219d9eb8c",
    "title": "PowerWorld Software Maintenance Renewal",
-   "deadline": "2026-12-18T17:00:00+00:00",
+   "deadline": "2026-12-21T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-12",
-   "last_sent": "2026-12-12"
+   "last_sent": "2026-12-16"
   },
   "sol:N0018927QW044|DEPT OF DEFENSE": {
    "notice_id": "a6d41caee0984d11904a1d9b30b588da",
@@ -1136,6 +1160,14 @@
    "set_aside": "",
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-08"
+  },
+  "sol:W911QX27QA026|DEPT OF DEFENSE": {
+   "notice_id": "a6d88e3681e344949726db9572cb6d53",
+   "title": "Renewal of one (1) RecurDyn software licenses with software maintenance.",
+   "deadline": "2026-12-22T16:59:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-16",
+   "last_sent": "2026-12-16"
   },
   "sol:W912CN27QA014|DEPT OF DEFENSE": {
    "notice_id": "a67b085ef1d64513a0ddf80426b1dda6",
