@@ -97,13 +97,21 @@
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-08"
   },
+  "sol:15B70027PR000046|JUSTICE, DEPARTMENT OF": {
+   "notice_id": "4764f8fcab094d8dba0c5fc25e6617c9",
+   "title": "Sources Sought- Teleradiology Services",
+   "deadline": "2026-12-31T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-17",
+   "last_sent": "2026-12-17"
+  },
   "sol:15DDHQ-27-RFI-FABT02|JUSTICE, DEPARTMENT OF": {
-   "notice_id": "f3142a61940f44bea4117d2d2bae91fd",
+   "notice_id": "f55f08d66f9b49309f2f08d55cd33bf7",
    "title": "Fountainhead",
-   "deadline": "2026-12-24T19:00:00+00:00",
-   "set_aside": "SBA",
+   "deadline": "2026-12-28T17:00:00+00:00",
+   "set_aside": "",
    "first_sent": "2026-11-24",
-   "last_sent": "2026-11-24"
+   "last_sent": "2026-12-17"
   },
   "sol:19AQMM24R0113|STATE, DEPARTMENT OF": {
    "notice_id": "bb11d6041195431fab93de7c1c084aa0",
@@ -323,11 +331,11 @@
   },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b13a235a016746a0a91fef1181997672",
-   "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging    System",
+   "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
    "deadline": "2027-01-06T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-12-16"
+   "last_sent": "2026-12-17"
   },
   "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
@@ -713,6 +721,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:FA452827NKH01|DEPT OF DEFENSE": {
+   "notice_id": "0a8a73823d6948f5bd04107de019066d",
+   "title": "Notice of Intent to Solicit to a Single Source: MILO Warranty",
+   "deadline": "2026-12-31T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-17",
+   "last_sent": "2026-12-17"
+  },
   "sol:FA462527Q0001|DEPT OF DEFENSE": {
    "notice_id": "66b34bb21e5b43cfb35bad1ba5091e42",
    "title": "Notice of Intent for Sole Source Award to Applied Research Associates, INC. for Mission Planning Support Tool Services at Whiteman AFB",
@@ -936,6 +952,14 @@
    "set_aside": "ISBEE",
    "first_sent": "2026-12-15",
    "last_sent": "2026-12-15"
+  },
+  "sol:JAIMI-2027-01|DEPT OF DEFENSE": {
+   "notice_id": "7dbd5c377bdf4b03b01ce9d45a3a018a",
+   "title": "Joint Acquisition Intelligence Mission Integration (JAIMI) Follow-on",
+   "deadline": "2027-01-13T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-17",
+   "last_sent": "2026-12-17"
   },
   "sol:JT101320261102|DEPT OF DEFENSE": {
    "notice_id": "9ce007d3ceb841368b9269968d60f5a7",
@@ -1208,6 +1232,14 @@
    "set_aside": "",
    "first_sent": "2026-12-16",
    "last_sent": "2026-12-16"
+  },
+  "sol:W912CN-27-Q-A011|DEPT OF DEFENSE": {
+   "notice_id": "6f0a8d431af849edb68e8ff309409b86",
+   "title": "USAG-HI Information Technology Automation Management Support Services",
+   "deadline": "2026-12-29T18:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-17",
+   "last_sent": "2026-12-17"
   },
   "sol:W912CN27QA014|DEPT OF DEFENSE": {
    "notice_id": "a67b085ef1d64513a0ddf80426b1dda6",
