@@ -329,6 +329,22 @@
    "first_sent": "2026-12-12",
    "last_sent": "2026-12-12"
   },
+  "sol:36C10B27Q0185|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "a5e29c7651ee4a0a81941620813ad658",
+   "title": "R410--Request for Information for Comprehensive Outcomes through Modernization, Performance, Analysis, Solutions & Services Indefinite Delivery/Indefinite Quantity",
+   "deadline": "2027-01-04T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
+  "sol:36C10B27Q0196|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "dbec74ae29ad4ce8a0d46acb34678e2f",
+   "title": "DA01--Enterprise MFD-as-a-Service (VA-27-00028867)",
+   "deadline": "2027-01-08T18:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:36C10B27R0003|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b13a235a016746a0a91fef1181997672",
    "title": "DA10--Radiology and Cardiology Foundational Enterprise Imaging System",
@@ -449,6 +465,14 @@
    "first_sent": "2026-11-20",
    "last_sent": "2026-12-10"
   },
+  "sol:693C7327Q000006|TRANSPORTATION, DEPARTMENT OF": {
+   "notice_id": "980567a6b2164917b02059d429f5980e",
+   "title": "FY27 ORACLE PRIMAVERA P6 SOFTWARE-ORACLE CORP PRODUCTS",
+   "deadline": "2027-01-04T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:70FA3127I00000002|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "17878c50e7734edf9371b6c03f867aa5",
    "title": "FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept",
@@ -514,12 +538,12 @@
    "last_sent": "2026-12-15"
   },
   "sol:75H71027Q00004|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
-   "notice_id": "575a28b1145049d28063ab7ed5d14456",
+   "notice_id": "bb91751d1e964449a581f03528ce72c4",
    "title": "Pharmacy Patient Workflow Tracking System",
-   "deadline": "2026-12-18T21:00:00+00:00",
+   "deadline": "2027-01-06T21:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-11-20",
-   "last_sent": "2026-12-10"
+   "last_sent": "2026-12-18"
   },
   "sol:75N98027Q00137|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "4d17aea553b44bb9998d5dcaedd8b854",
@@ -617,6 +641,14 @@
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-04"
   },
+  "sol:BIOVEHEXIT_2026|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "6a5c4a1e8b3843b5be74f38fe03d11ca",
+   "title": "Biometric Vehicle Exit 2026",
+   "deadline": "2027-01-22T19:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:BN-ATF-00001|DEPT OF DEFENSE": {
    "notice_id": "34b9eb098ccc4c739772476679e33aea",
    "title": "Battle Management, Command, Control, Communications, and Space Intelligence (BMC3I) Autonomous Tactical Fabric (ATF) Request for Information",
@@ -650,12 +682,12 @@
    "last_sent": "2026-12-10"
   },
   "sol:DAS-RPAXXX1|ADMINISTRATIVE OFFICE OF THE US COURTS": {
-   "notice_id": "6cf74a6c11b44cd59f6d0d7c920dd24a",
+   "notice_id": "bf9a5729c06a46b6960d88bd9e7f995d",
    "title": "RPA IT Planning Solution",
-   "deadline": "2026-12-15T20:00:00+00:00",
+   "deadline": "2026-12-30T20:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-01",
-   "last_sent": "2026-12-01"
+   "last_sent": "2026-12-18"
   },
   "sol:DISA-OTA-27-R-ICAM|DEPT OF DEFENSE": {
    "notice_id": "b1dc0f7d1e2f4525a271f894957de949",
@@ -680,6 +712,14 @@
    "set_aside": "",
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
+  },
+  "sol:ESC-RFI|TRANSPORTATION, DEPARTMENT OF": {
+   "notice_id": "a88b406ecad144b18f8823166461bab0",
+   "title": "REQUEST FOR INFORMATION – MARKET SURVEY (RFI-MS)",
+   "deadline": "2026-12-23T20:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
   },
   "sol:F2027701000007|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "44f80b43f9e8497ea053e5437915eb6f",
@@ -865,6 +905,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:HHS-27-NOI-ASPAOGC-FOIA|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "1e75255da5b043acb0d1fc6e8a099ff9",
+   "title": "NOTICE OF INTENT TO SOLE SOURCE -Integrated FOIA, Litigation, and Oversight Production and Redaction Pipeline",
+   "deadline": "2027-01-01T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:HHS-ONS-27-SSN-1|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "3813d57eef5b40f19f57fdeebeeb6056",
    "title": "Operations and Maintenance (O&M) Support for HHS Executive Conference Rooms – AV/VTC Systems",
@@ -874,12 +922,12 @@
    "last_sent": "2026-12-08"
   },
   "sol:HM0476-AGIS-BRIDGE|DEPT OF DEFENSE": {
-   "notice_id": "af97c6b0d9de4937a32f06acc9aa46c7",
+   "notice_id": "2ce8a65daf7f420db7efc3839405f698",
    "title": "Notice of Intent to Sole Source the AGIS Bridge Contract",
-   "deadline": "2026-12-24T15:00:00+00:00",
+   "deadline": "2026-12-31T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-08",
-   "last_sent": "2026-12-08"
+   "last_sent": "2026-12-18"
   },
   "sol:HM047627-MERCURY|DEPT OF DEFENSE": {
    "notice_id": "7714b6b4d23f4626b58cbda748f91db7",
@@ -952,6 +1000,14 @@
    "set_aside": "ISBEE",
    "first_sent": "2026-12-15",
    "last_sent": "2026-12-15"
+  },
+  "sol:IHS1532786|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "0028ab73aedd4538bfad05064def1470",
+   "title": "SOURCES SOUGHT: Lansweeper Subscription for Kayenta Health Center",
+   "deadline": "2026-12-26T00:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
   },
   "sol:JAIMI-2027-01|DEPT OF DEFENSE": {
    "notice_id": "7dbd5c377bdf4b03b01ce9d45a3a018a",
@@ -1089,6 +1145,14 @@
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-03"
   },
+  "sol:N65236-27-SIMACQ-LSUBP00011-0010|DEPT OF DEFENSE": {
+   "notice_id": "66c0e547ab854541809f1c9c1a814985",
+   "title": "CFENGINE RENEWAL",
+   "deadline": "2027-01-04T20:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:N6523627Q0061|DEPT OF DEFENSE": {
    "notice_id": "58067ab5c6854aa294d24fb0f5bac06a",
    "title": "GEO Jobe - Backup My Org Software Renewal",
@@ -1169,6 +1233,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
+  "sol:SP330027Q0039|DEPT OF DEFENSE": {
+   "notice_id": "37424961bf2c4d639cd5118f6a476193",
+   "title": "HighGear Software Maintenance and Technical Support",
+   "deadline": "2027-01-25T17:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-18",
+   "last_sent": "2026-12-18"
+  },
   "sol:SP470927Q0002|DEPT OF DEFENSE": {
    "notice_id": "b3c7145ec7174d749a232384a3b17294",
    "title": "Operational Energy Applications (OEA)",
@@ -1186,12 +1258,12 @@
    "last_sent": "2026-12-03"
   },
   "sol:SPRRA2-27-R-SP09|DEPT OF DEFENSE": {
-   "notice_id": "c1b1140aa1674c6a97f541297fbee231",
+   "notice_id": "742d75828fff474d9b6f8293ba97e127",
    "title": "Sole Source to DRS Sustainment Systems, Inc. | Tear Down, Inspection, and Evaluation (TIE&R) of Control Power Supply",
-   "deadline": "2026-12-15T22:00:00+00:00",
+   "deadline": "2027-01-19T21:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-01",
-   "last_sent": "2026-12-01"
+   "last_sent": "2026-12-18"
   },
   "sol:TRANSCOM25CSO001|DEPT OF DEFENSE": {
    "notice_id": "497a31d9cf4a4c3e8dede8e1b9711fdd",
