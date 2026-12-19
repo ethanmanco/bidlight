@@ -353,6 +353,14 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-12-17"
   },
+  "sol:36C10B27R0009|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "9d1f3f600db1477d89dc07151a9db7ec",
+   "title": "N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
+   "deadline": "2026-12-30T14:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-19",
+   "last_sent": "2026-12-19"
+  },
   "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
    "title": "DJ10--Alertus Enhanced Notification Licensing & Premier Support",
@@ -594,12 +602,12 @@
    "last_sent": "2026-12-08"
   },
   "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
-   "notice_id": "e5b97b8fedf64bd382c2ae11706f9a74",
+   "notice_id": "c5011598ead94185be958c062cda6ad1",
    "title": "Total Channel Updates",
    "deadline": "2026-12-31T04:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-12",
-   "last_sent": "2026-12-16"
+   "last_sent": "2026-12-19"
   },
   "sol:A032386|DEPT OF DEFENSE": {
    "notice_id": "1588473bc4854d1eb548abb5cca1b2a3",
@@ -1121,6 +1129,22 @@
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
   },
+  "sol:N0018927QW052|DEPT OF DEFENSE": {
+   "notice_id": "cc7642e5d9c4435ab7cde9bc28eb68d1",
+   "title": "Digital Forensics Examiner Services",
+   "deadline": "2027-01-08T21:00:00+00:00",
+   "set_aside": "SDVOSBC",
+   "first_sent": "2026-12-19",
+   "last_sent": "2026-12-19"
+  },
+  "sol:N00244-27-R-0005|DEPT OF DEFENSE": {
+   "notice_id": "30caf970ae41458d8c343fd03087e45d",
+   "title": "OFFICE AUTOMATION ASSISTANT SUPPORT SERVICES",
+   "deadline": "2028-01-18T18:00:00+00:00",
+   "set_aside": "WOSBSS",
+   "first_sent": "2026-12-19",
+   "last_sent": "2026-12-19"
+  },
   "sol:N4215827QC009|DEPT OF DEFENSE": {
    "notice_id": "5b13963147694a2e89b6aeb73579d481",
    "title": "Radioactive Liquid Waste Processing Process Controls Replacement (PLC Upgrade)",
@@ -1306,12 +1330,12 @@
    "last_sent": "2026-12-16"
   },
   "sol:W912CN-27-Q-A011|DEPT OF DEFENSE": {
-   "notice_id": "6f0a8d431af849edb68e8ff309409b86",
+   "notice_id": "5a1db97a971e47fabe67c65dd72292d9",
    "title": "USAG-HI Information Technology Automation Management Support Services",
    "deadline": "2026-12-29T18:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-17",
-   "last_sent": "2026-12-17"
+   "last_sent": "2026-12-19"
   },
   "sol:W912CN27QA014|DEPT OF DEFENSE": {
    "notice_id": "a67b085ef1d64513a0ddf80426b1dda6",
