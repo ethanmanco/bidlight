@@ -153,6 +153,22 @@
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-18"
   },
+  "sol:261221|AGRICULTURE, DEPARTMENT OF": {
+   "notice_id": "caf179d7491b42ce9e3c42e7d39b9d7b",
+   "title": "RFI Forest Inventory and Analysis (FIA) Integrated Information Management and Technical Support Services",
+   "deadline": "2027-01-22T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-21",
+   "last_sent": "2026-12-21"
+  },
+  "sol:270844|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
+   "notice_id": "3a7799536d6c49198af0bf437ba9d0a8",
+   "title": "Program/Project Title\tPart D Transaction Facilitator Bridge",
+   "deadline": "2027-01-06T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-21",
+   "last_sent": "2026-12-21"
+  },
   "sol:36C10B26Q0436|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "1a3c70437f5b470297d91a1c031e691e",
    "title": "DA01--VA OIT BAM Product Line Appeals Modernization - RFI",
@@ -1360,6 +1376,14 @@
    "set_aside": "",
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-11"
+  },
+  "sol:W912HQ27S0011|DEPT OF DEFENSE": {
+   "notice_id": "c06b45cae27448b8bd520c7f726ddee8",
+   "title": "USACE CEALS SaaS eDiscovery",
+   "deadline": "2027-01-12T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-21",
+   "last_sent": "2026-12-21"
   },
   "sol:W91RUS27RA001|DEPT OF DEFENSE": {
    "notice_id": "d20ba1a90f31442483902adedabe2449",
