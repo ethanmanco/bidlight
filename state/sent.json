@@ -154,20 +154,20 @@
    "last_sent": "2026-11-18"
   },
   "sol:261221|AGRICULTURE, DEPARTMENT OF": {
-   "notice_id": "caf179d7491b42ce9e3c42e7d39b9d7b",
+   "notice_id": "7aa28b93fe0644638b57322d4935c11a",
    "title": "RFI Forest Inventory and Analysis (FIA) Integrated Information Management and Technical Support Services",
    "deadline": "2027-01-22T22:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-21",
-   "last_sent": "2026-12-21"
+   "last_sent": "2026-12-22"
   },
   "sol:270844|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "3a7799536d6c49198af0bf437ba9d0a8",
-   "title": "Program/Project Title\tPart D Transaction Facilitator Bridge",
+   "title": "Program/Project Title Part D Transaction Facilitator Bridge",
    "deadline": "2027-01-06T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-21",
-   "last_sent": "2026-12-21"
+   "last_sent": "2026-12-22"
   },
   "sol:36C10B26Q0436|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "1a3c70437f5b470297d91a1c031e691e",
@@ -224,6 +224,14 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:36C10B27Q0101|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "63142970b04847fba72594e07a64fcc4",
+   "title": "DA10--Jan 10 Prudentia Medcodr (VA-27-00008697)",
+   "deadline": "2026-12-31T15:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-22",
+   "last_sent": "2026-12-22"
   },
   "sol:36C10B27Q0117|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b0998b24866242dc92ee4ce9648316aa",
@@ -610,12 +618,12 @@
    "last_sent": "2026-11-24"
   },
   "sol:95476727R1207|UNITED STATES HOLOCAUST MEMORIAL MUSEUM": {
-   "notice_id": "b6d8141da33a4503bffd01e6ba534c3c",
+   "notice_id": "0228784a879e48b58daa5887c40ecfe7",
    "title": "PeopleSoft Operations and Maintenance",
-   "deadline": "2027-01-08T22:00:00+00:00",
+   "deadline": "2027-01-22T22:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-08",
-   "last_sent": "2026-12-08"
+   "last_sent": "2026-12-22"
   },
   "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
    "notice_id": "c5011598ead94185be958c062cda6ad1",
@@ -890,12 +898,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:FA8771-26-S-C0001|DEPT OF DEFENSE": {
-   "notice_id": "4a10c9f2e2cf4732affc0f4f68d1c938",
+   "notice_id": "687defd171984ff09750b84c67b1589a",
    "title": "Department of the Air Force Business and Enterprise Systems (BES) Commercial Solutions Opening (CSO)",
    "deadline": null,
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-12-10"
+   "last_sent": "2026-12-22"
   },
   "sol:FA940127Q0001|DEPT OF DEFENSE": {
    "notice_id": "3781b6c27eaa4938842fe44217964d14",
@@ -912,6 +920,14 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-18"
+  },
+  "sol:FY27-01|DEPT OF DEFENSE": {
+   "notice_id": "fbb783f4cf444ce4b429e8a514cb29fb",
+   "title": "ENTERPRISE HEALTHCARE COLLABORATION, REAL-TIME CLINICAL MESSAGING, AND PHYSICIAN ON-CALL SCHEDULING PLATFORM",
+   "deadline": "2027-01-22T16:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-22",
+   "last_sent": "2026-12-22"
   },
   "sol:FY27_SHIP_ACQUISITION_ENGINEERING_CORRESPONDENCE_MANAGEMENT_SYSTEM|COMMERCE, DEPARTMENT OF": {
    "notice_id": "3a828267980b43cb95f6119c7108c411",
