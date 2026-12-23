@@ -226,12 +226,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:36C10B27Q0101|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "63142970b04847fba72594e07a64fcc4",
+   "notice_id": "ef080f3111f84c7a988d4dc53d33e4f2",
    "title": "DA10--Jan 10 Prudentia Medcodr (VA-27-00008697)",
    "deadline": "2026-12-31T15:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-22",
-   "last_sent": "2026-12-22"
+   "last_sent": "2026-12-23"
   },
   "sol:36C10B27Q0117|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "b0998b24866242dc92ee4ce9648316aa",
@@ -378,12 +378,12 @@
    "last_sent": "2026-12-17"
   },
   "sol:36C10B27R0009|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "9d1f3f600db1477d89dc07151a9db7ec",
-   "title": "N065--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
+   "notice_id": "13767009d85d4cb4be2174903c2d2b91",
+   "title": "7G21--BNE Hillrom Voalte Nurse Call Requirement (New Work)",
    "deadline": "2026-12-30T14:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-19",
-   "last_sent": "2026-12-19"
+   "last_sent": "2026-12-23"
   },
   "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
@@ -409,6 +409,14 @@
    "first_sent": "2026-12-01",
    "last_sent": "2026-12-12"
   },
+  "sol:36C25727Q0180|VETERANS AFFAIRS, DEPARTMENT OF": {
+   "notice_id": "e6645cde6f07422b95407e02a603528a",
+   "title": "DA10--Emergency Medicine- Compass AI Ultrasound Management Workflow Platform (VA-27-00017508)",
+   "deadline": "2026-12-30T21:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-23",
+   "last_sent": "2026-12-23"
+  },
   "sol:36C25927Q0061|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "2844a59e27da407db5c5aac404bd35d7",
    "title": "AI tool for Medication Reconciliation and Clinical Review",
@@ -416,14 +424,6 @@
    "set_aside": "",
    "first_sent": "2026-11-20",
    "last_sent": "2026-11-20"
-  },
-  "sol:36C26027Q0119|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "f107f75ec18a48d09c520c29cf744ece",
-   "title": "DA10--New HTM V20 ECG Management System Support Base Plus Four",
-   "deadline": "2026-11-23T18:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:36C26027Q0155|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "12bfd76fffd947eb870e330309d2cad9",
@@ -514,12 +514,12 @@
    "last_sent": "2026-11-27"
   },
   "sol:70RTAC26R00000007|HOMELAND SECURITY, DEPARTMENT OF": {
-   "notice_id": "2fc4214fd3754106ac745bf93a29369e",
+   "notice_id": "53d40432910e461abcda16d6d686080e",
    "title": "DHS Network Operations Security Center (NOSC) Network, Cloud, and Cyber Services (NCCS) 2.0",
-   "deadline": "2026-12-14T19:00:00+00:00",
+   "deadline": "2027-01-20T19:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-02"
+   "last_sent": "2026-12-23"
   },
   "sol:70SBUR27I00000004|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "04b6f9be76a24c9f9fa3d140d6878df5",
@@ -544,14 +544,6 @@
    "set_aside": "",
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-24"
-  },
-  "sol:70ZA0127AIRC12001|HOMELAND SECURITY, DEPARTMENT OF": {
-   "notice_id": "d11021cb4fc14020b5eff9532adb071f",
-   "title": "U.S. Coast Guard Augmented Reality and Virtual Reality Training Devices",
-   "deadline": "2026-11-23T19:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:7571TE27Q00078|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "195e8490b262403aa36684d050b62d05",
@@ -712,6 +704,22 @@
    "set_aside": "",
    "first_sent": "2026-12-10",
    "last_sent": "2026-12-10"
+  },
+  "sol:CORHQ-26-Q-0481|FEDERAL DEPOSIT INSURANCE CORPORATION": {
+   "notice_id": "e472f4d38768421a86cf39ff7a88ff8b",
+   "title": "Riverbed Hardware and Software Maintenance for FDIC",
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-23",
+   "last_sent": "2026-12-23"
+  },
+  "sol:CORHQ-26-Q-0483|FEDERAL DEPOSIT INSURANCE CORPORATION": {
+   "notice_id": "b388845543ed43c9adb564126c15f310",
+   "title": "Attachmate Reflections Software Maintenance",
+   "deadline": "2027-01-12T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-23",
+   "last_sent": "2026-12-23"
   },
   "sol:DAS-RPAXXX1|ADMINISTRATIVE OFFICE OF THE US COURTS": {
    "notice_id": "bf9a5729c06a46b6960d88bd9e7f995d",
@@ -898,12 +906,12 @@
    "last_sent": "2026-11-16"
   },
   "sol:FA8771-26-S-C0001|DEPT OF DEFENSE": {
-   "notice_id": "687defd171984ff09750b84c67b1589a",
+   "notice_id": "d20c77bbe5944d67aa2c07a2ce36dde0",
    "title": "Department of the Air Force Business and Enterprise Systems (BES) Commercial Solutions Opening (CSO)",
    "deadline": null,
    "set_aside": "",
    "first_sent": "2026-11-16",
-   "last_sent": "2026-12-22"
+   "last_sent": "2026-12-23"
   },
   "sol:FA940127Q0001|DEPT OF DEFENSE": {
    "notice_id": "3781b6c27eaa4938842fe44217964d14",
@@ -1249,6 +1257,14 @@
    "first_sent": "2026-11-17",
    "last_sent": "2026-11-17"
   },
+  "sol:PRDA270300|COMMODITY FUTURES TRADING COMMISSION": {
+   "notice_id": "b3783cda66e7409ba7c76dd599832c54",
+   "title": "Page Vault Subscription",
+   "deadline": "2027-01-04T14:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-23",
+   "last_sent": "2026-12-23"
+  },
   "sol:PRE-SOLICITATION_NOTICE_SHIELD_2_0|DEPT OF DEFENSE": {
    "notice_id": "e2357f4c6fed42c9826fda5adcc80568",
    "title": "Pre-solicitation Notice: SHIELD 2.0",
@@ -1336,14 +1352,6 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-12-11"
-  },
-  "sol:W906ZL27RA001|DEPT OF DEFENSE": {
-   "notice_id": "7aba6034a12643f1ac8ec5ed23bafcca",
-   "title": "UAS AND TRACR II INTERFACE CONTROL DOCUMENT (ICD) COMPLIANCE",
-   "deadline": "2026-11-22T21:30:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:W911KF-27-S-A001|DEPT OF DEFENSE": {
    "notice_id": "13ef952e621e4e2b85fdd590e3110bed",
