@@ -73,6 +73,14 @@
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
   },
+  "sol:140D0427Q0887|INTERIOR, DEPARTMENT OF THE": {
+   "notice_id": "03fe5362075e4a9dbdc2a2b90f547028",
+   "title": "HRD ALLTAX software",
+   "deadline": "2027-01-25T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-24",
+   "last_sent": "2026-12-24"
+  },
   "sol:140R4026R0021|INTERIOR, DEPARTMENT OF THE": {
    "notice_id": "30829227e1be43cbb8ddbf537709616a",
    "title": "D--IMT HDB Service IDIQ Contract",
@@ -513,13 +521,21 @@
    "first_sent": "2026-11-17",
    "last_sent": "2026-11-27"
   },
+  "sol:70RSAT27RFI000013|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "8692b1d100344e5c9de2835f1fd41697",
+   "title": "Assessment Event C-UxS Operations",
+   "deadline": "2027-01-23T04:59:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-24",
+   "last_sent": "2026-12-24"
+  },
   "sol:70RTAC26R00000007|HOMELAND SECURITY, DEPARTMENT OF": {
-   "notice_id": "53d40432910e461abcda16d6d686080e",
+   "notice_id": "5c39fc5b7e344655b183483f474ad9b8",
    "title": "DHS Network Operations Security Center (NOSC) Network, Cloud, and Cyber Services (NCCS) 2.0",
    "deadline": "2027-01-20T19:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-02",
-   "last_sent": "2026-12-23"
+   "last_sent": "2026-12-24"
   },
   "sol:70SBUR27I00000004|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "04b6f9be76a24c9f9fa3d140d6878df5",
@@ -592,14 +608,6 @@
    "set_aside": "SBA",
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-02"
-  },
-  "sol:80NSSC27|NATIONAL AERONAUTICS AND SPACE ADMINISTRATION": {
-   "notice_id": "97a1f3875ca14f428fc0aa32fc9eb0e9",
-   "title": "FY27 HighGear Software Renewal ELMT STANDALONE",
-   "deadline": "2026-11-24T18:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-17",
-   "last_sent": "2026-11-17"
   },
   "sol:89503511242026|ENERGY, DEPARTMENT OF": {
    "notice_id": "75df0a1c712e435bb2decfcca8278a5d",
@@ -706,12 +714,12 @@
    "last_sent": "2026-12-10"
   },
   "sol:CORHQ-26-Q-0481|FEDERAL DEPOSIT INSURANCE CORPORATION": {
-   "notice_id": "e472f4d38768421a86cf39ff7a88ff8b",
+   "notice_id": "a0859a2386c14d0fb5f55d499a21164c",
    "title": "Riverbed Hardware and Software Maintenance for FDIC",
    "deadline": "2027-01-11T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-23",
-   "last_sent": "2026-12-23"
+   "last_sent": "2026-12-24"
   },
   "sol:CORHQ-26-Q-0483|FEDERAL DEPOSIT INSURANCE CORPORATION": {
    "notice_id": "b388845543ed43c9adb564126c15f310",
@@ -752,6 +760,14 @@
    "set_aside": "",
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
+  },
+  "sol:DOIDSAM27E003|INTERIOR, DEPARTMENT OF THE": {
+   "notice_id": "721c029f91ac4cd69a119b2f613db536",
+   "title": "D--RFI for the Modernization and Replacement of EDMS",
+   "deadline": "2027-01-13T22:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-24",
+   "last_sent": "2026-12-24"
   },
   "sol:ESC-RFI|TRANSPORTATION, DEPARTMENT OF": {
    "notice_id": "a88b406ecad144b18f8823166461bab0",
@@ -840,14 +856,6 @@
    "set_aside": "",
    "first_sent": "2026-11-23",
    "last_sent": "2026-11-23"
-  },
-  "sol:FA704627_RFI_DATA_CATALOG|DEPT OF DEFENSE": {
-   "notice_id": "d826907afb7247e091c636869b85245a",
-   "title": "AFOTEC Data Discoverability, Semantic Governance, and AI Readiness Minimum Viable Product (MVP)",
-   "deadline": "2026-11-24T17:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-18",
-   "last_sent": "2026-11-18"
   },
   "sol:FA800327ZD0001|DEPT OF DEFENSE": {
    "notice_id": "4b56c2cfcaa24b19b51a40ca170c41f8",
