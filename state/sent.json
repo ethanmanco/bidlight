@@ -657,14 +657,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-18"
   },
-  "sol:BATDOK001|DEPT OF DEFENSE": {
-   "notice_id": "dddfb9dab7c84cefacc5bea1a881a225",
-   "title": "BATDOK Family of Systems (FoS)",
-   "deadline": "2026-11-25T17:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
-  },
   "sol:BIOPEDEXIT_2026|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "bce0bd5da7f14aedbd6baa58f6c6faa2",
    "title": "Biometric Pedestrian Exit 2026",
@@ -1144,14 +1136,6 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-19",
    "last_sent": "2026-11-19"
-  },
-  "sol:N0017327Q1301411360|DEPT OF DEFENSE": {
-   "notice_id": "c437495c5f5444c09ecbd187eaf4553b",
-   "title": "Thinkmate Gigabyte Server",
-   "deadline": "2026-11-25T14:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-18",
-   "last_sent": "2026-11-18"
   },
   "sol:N0017327Q5806|DEPT OF DEFENSE": {
    "notice_id": "a1188367f9664459a43ab162af2d1fd0",
