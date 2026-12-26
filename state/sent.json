@@ -41,14 +41,6 @@
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-08"
   },
-  "sol:12760427Q0008|AGRICULTURE, DEPARTMENT OF": {
-   "notice_id": "68dee4b83f094c06bfa9c2aaacb46e5f",
-   "title": "Lectra Gerber AccuMark Software",
-   "deadline": "2026-11-25T22:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-18",
-   "last_sent": "2026-11-18"
-  },
   "sol:1301381741|DEPT OF DEFENSE": {
    "notice_id": "cf7f1ebcc82c4878bcabd938bb1f5c91",
    "title": "XACTA software",
@@ -626,12 +618,12 @@
    "last_sent": "2026-12-22"
   },
   "sol:9594CS27Q0012|COURT SERVICES AND OFFENDER SUPERVISION AGENCY": {
-   "notice_id": "c5011598ead94185be958c062cda6ad1",
+   "notice_id": "9b4784a59f2b471f9ee467f42a43ee8f",
    "title": "Total Channel Updates",
-   "deadline": "2026-12-31T04:00:00+00:00",
+   "deadline": null,
    "set_aside": "SBA",
    "first_sent": "2026-12-12",
-   "last_sent": "2026-12-19"
+   "last_sent": "2026-12-26"
   },
   "sol:A032386|DEPT OF DEFENSE": {
    "notice_id": "1588473bc4854d1eb548abb5cca1b2a3",
@@ -912,14 +904,6 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-12-23"
-  },
-  "sol:FA940127Q0001|DEPT OF DEFENSE": {
-   "notice_id": "3781b6c27eaa4938842fe44217964d14",
-   "title": "Safety-Integrated Risk Information System",
-   "deadline": "2026-11-25T19:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:FEMA_2026_DIRECT_HOUSING_MODERNIZATION_CAPABILITIES_RFI|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "0b41b6e4b103455586bf6ed49031f860",
@@ -1400,14 +1384,6 @@
    "set_aside": "",
    "first_sent": "2026-12-21",
    "last_sent": "2026-12-21"
-  },
-  "sol:W91RUS27RA001|DEPT OF DEFENSE": {
-   "notice_id": "d20ba1a90f31442483902adedabe2449",
-   "title": "TOTAL ENGINEERING AND INTEGRATION SERVICES (TEIS) IV On-Ramp Opportunity",
-   "deadline": "2026-11-25T23:00:00+00:00",
-   "set_aside": "SBP",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-20"
   }
  }
 }
