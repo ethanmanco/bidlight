@@ -457,6 +457,14 @@
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-25"
   },
+  "sol:60RRBH27S0001|RAILROAD RETIREMENT BOARD": {
+   "notice_id": "d10c3b8dd6d945f78d49227d024bd023",
+   "title": "Request for Information and Capabilities (RFI) for Identity Resolution and a Persistent Unique Identifier",
+   "deadline": "2027-01-14T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-28",
+   "last_sent": "2026-12-28"
+  },
   "sol:6200000239|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "53ed5279944f4c65a6813e4d699a6762",
    "title": "DMP Direct - Entre Licensing and Support",
@@ -721,14 +729,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-25"
   },
-  "sol:DLA-RFI-CT-2027-WBOS-MKTRES|DEPT OF DEFENSE": {
-   "notice_id": "2f457e8ce04944978a823a1ad8112abb",
-   "title": "DLA-RFI-CT-2027-WBOS-MKTRES",
-   "deadline": "2026-11-27T21:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-20"
-  },
   "sol:DOIASAM270018|INTERIOR, DEPARTMENT OF THE": {
    "notice_id": "a6ddec3385a54a7b8373f35f08d23f37",
    "title": "D--Rapid Deployment, Operations & Sustainment Support",
@@ -848,14 +848,6 @@
    "set_aside": "",
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
-  },
-  "sol:FA822227QVXG1|DEPT OF DEFENSE": {
-   "notice_id": "2c15129c4e7a42b59cbfcb7ac07c98c9",
-   "title": "Keysight Vector Signal Generator",
-   "deadline": "2026-11-27T23:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
   },
   "sol:FA830727RB009|DEPT OF DEFENSE": {
    "notice_id": "cb3d70cb9e514d10b7e487b36f3430fe",
