@@ -458,12 +458,12 @@
    "last_sent": "2026-11-25"
   },
   "sol:60RRBH27S0001|RAILROAD RETIREMENT BOARD": {
-   "notice_id": "d10c3b8dd6d945f78d49227d024bd023",
+   "notice_id": "a44079bce49243b7b0c1246503840fd3",
    "title": "Request for Information and Capabilities (RFI) for Identity Resolution and a Persistent Unique Identifier",
    "deadline": "2027-01-14T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-28",
-   "last_sent": "2026-12-28"
+   "last_sent": "2026-12-29"
   },
   "sol:6200000239|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "53ed5279944f4c65a6813e4d699a6762",
@@ -849,14 +849,6 @@
    "first_sent": "2026-12-03",
    "last_sent": "2026-12-03"
   },
-  "sol:FA830727RB009|DEPT OF DEFENSE": {
-   "notice_id": "cb3d70cb9e514d10b7e487b36f3430fe",
-   "title": "Notice of Proposed Contract Action/Notice of Intent to Sole Source Platform One Party Bus Bridge 2",
-   "deadline": "2026-11-29T15:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-23",
-   "last_sent": "2026-11-23"
-  },
   "sol:FA830727RB010|DEPT OF DEFENSE": {
    "notice_id": "d23c568a4578471da40a36cad8f22902",
    "title": "Notice of Proposed Contract Action/Notice of Intent to Sole Source Platform One Party Bus Bridge 3",
@@ -968,6 +960,14 @@
    "set_aside": "SBA",
    "first_sent": "2026-12-05",
    "last_sent": "2026-12-05"
+  },
+  "sol:HM047627SC001|DEPT OF DEFENSE": {
+   "notice_id": "7bf3a89e4b9c4e9fa0ba127ecf1200e3",
+   "title": "PINNACLES",
+   "deadline": "2027-01-22T17:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-29",
+   "last_sent": "2026-12-29"
   },
   "sol:HM047627TERRATIDE|DEPT OF DEFENSE": {
    "notice_id": "6bbfbbc17d8d4601901210b32429f723",
@@ -1184,6 +1184,14 @@
    "set_aside": "",
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-08"
+  },
+  "sol:N6660427Q0060|DEPT OF DEFENSE": {
+   "notice_id": "3907b90769fe4299aa9659a224f7b8c3",
+   "title": "Charon VAX Emulation Solutions",
+   "deadline": "2027-01-04T16:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-29",
+   "last_sent": "2026-12-29"
   },
   "sol:NBSFS-RFI01|DEPT OF DEFENSE": {
    "notice_id": "088f6208369a47eab0333e156503ed04",
