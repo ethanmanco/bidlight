@@ -81,14 +81,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-19"
   },
-  "sol:140RR027Q0029|INTERIOR, DEPARTMENT OF THE": {
-   "notice_id": "1f251a45d8074dd0b9e000503be062ae",
-   "title": "R--IT TSC - DATA ANALYTICS AND SERVICES",
-   "deadline": "2026-11-30T17:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-17",
-   "last_sent": "2026-11-23"
-  },
   "sol:140RR027Q0070|INTERIOR, DEPARTMENT OF THE": {
    "notice_id": "24a746170fac4ca3904adff6c6cbbf8c",
    "title": "7A--Waterfall Renewal 2027",
@@ -136,14 +128,6 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-19"
-  },
-  "sol:2027-R-017|SENATE, THE": {
-   "notice_id": "0d57faed51cf44fbb4647ba266cb233d",
-   "title": "Asana Enterprise Renewal",
-   "deadline": "2026-11-30T18:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-21",
-   "last_sent": "2026-11-21"
   },
   "sol:2031JW27N00001|TREASURY, DEPARTMENT OF THE": {
    "notice_id": "40753072fa68490cbeeeba31dab9fd29",
@@ -193,14 +177,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
-  "sol:36C10B27Q0010|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "b00b4bdf8f164145a8e3932d16ace3bd",
-   "title": "DA10--Enterprise Database Vulnerability Scanning Solution",
-   "deadline": "2026-11-30T16:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-21",
-   "last_sent": "2026-11-21"
-  },
   "sol:36C10B27Q0022|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "8bb8e802ff0944ccae0490abfead9c83",
    "title": "6515--Methasoft Medication Dispensing System",
@@ -216,14 +192,6 @@
    "set_aside": "",
    "first_sent": "2026-11-25",
    "last_sent": "2026-11-26"
-  },
-  "sol:36C10B27Q0056|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "05e1ecb6acc245ee8a9a05c6f4bcea96",
-   "title": "DA01--Veterans Health Information Systems and Technology (VISTA) Blood Establishment Computer Software (VBECS) Operations and Maintenance Support II",
-   "deadline": "2026-11-30T18:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:36C10B27Q0101|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "ef080f3111f84c7a988d4dc53d33e4f2",
@@ -280,14 +248,6 @@
    "set_aside": "",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-25"
-  },
-  "sol:36C10B27Q0142|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "b105d0cce1774df595209236b81bec31",
-   "title": "DA01--RFI 36C10B27Q0056 Veterans Health Information Systems and Technology (VISTA) Blood Establishment Computer Software (VBECS) Operations and Maintenance Support II",
-   "deadline": "2026-11-30T18:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-21",
-   "last_sent": "2026-11-21"
   },
   "sol:36C10B27Q0144|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "cfd2bb292b394e778a636a84f39ca4ef",
@@ -385,14 +345,6 @@
    "first_sent": "2026-12-19",
    "last_sent": "2026-12-23"
   },
-  "sol:36C24527Q0081|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "77e2cd670c3040a6ad2a1fc44daa2bc5",
-   "title": "DJ10--Alertus Enhanced Notification Licensing & Premier Support",
-   "deadline": "2026-11-30T15:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-20",
-   "last_sent": "2026-11-20"
-  },
   "sol:36C25527Q0049|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "ef0438d3bd8f46a6bbb2e5085994e346",
    "title": "36C25527Q0049 - IVX & Cerner to Interface with EHRM",
@@ -488,6 +440,14 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
+  },
+  "sol:622776016|DEPT OF DEFENSE": {
+   "notice_id": "580ad6f374e94373a378d2f37dd416eb",
+   "title": "DISA Marketplace (DMP) Support",
+   "deadline": "2027-01-13T21:00:00+00:00",
+   "set_aside": "",
+   "first_sent": "2026-12-30",
+   "last_sent": "2026-12-30"
   },
   "sol:68HERW27Q0020|ENVIRONMENTAL PROTECTION AGENCY": {
    "notice_id": "b55ae4dc45b747709d73dc52869e1cfc",
@@ -609,6 +569,14 @@
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-24"
   },
+  "sol:93310027Q0002|FEDERAL MEDIATION AND CONCILIATION SERVICE": {
+   "notice_id": "02e2f25cb2a741eabc15e95c71413400",
+   "title": "FMCS Microsoft Unified Support Services",
+   "deadline": "2027-01-08T20:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-30",
+   "last_sent": "2026-12-30"
+  },
   "sol:95476727R1207|UNITED STATES HOLOCAUST MEMORIAL MUSEUM": {
    "notice_id": "0228784a879e48b58daa5887c40ecfe7",
    "title": "PeopleSoft Operations and Maintenance",
@@ -714,12 +682,12 @@
    "last_sent": "2026-12-23"
   },
   "sol:DAS-RPAXXX1|ADMINISTRATIVE OFFICE OF THE US COURTS": {
-   "notice_id": "bf9a5729c06a46b6960d88bd9e7f995d",
+   "notice_id": "12fcd95f307b43249e1df05a95b176e1",
    "title": "RPA IT Planning Solution",
-   "deadline": "2026-12-30T20:00:00+00:00",
+   "deadline": "2027-01-07T20:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-01",
-   "last_sent": "2026-12-18"
+   "last_sent": "2026-12-30"
   },
   "sol:DISA-OTA-27-R-ICAM|DEPT OF DEFENSE": {
    "notice_id": "b1dc0f7d1e2f4525a271f894957de949",
@@ -993,14 +961,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
-  "sol:HT9427-27-SSN-702|DEPT OF DEFENSE": {
-   "notice_id": "358f37ac0fb244f1a72af3e7e9477e44",
-   "title": "Automated Cost Estimating Integrated Tools (ACEIT)",
-   "deadline": "2026-11-30T19:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-24",
-   "last_sent": "2026-11-24"
-  },
   "sol:IHS1532098_SB|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "512913418f03495e91fe55d2748536f4",
    "title": "80 Wireless Barcode Medication Administration (BCMA)-ready barcode scanners",
@@ -1096,14 +1056,6 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-18",
    "last_sent": "2026-12-08"
-  },
-  "sol:N0017327Q1301411360A|DEPT OF DEFENSE": {
-   "notice_id": "f452d8c942ca48fe85e6cae9a05a8967",
-   "title": "Gigabyte Server G294-Z42-AAP2",
-   "deadline": "2026-11-30T14:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
   },
   "sol:N0017327Q5806|DEPT OF DEFENSE": {
    "notice_id": "a1188367f9664459a43ab162af2d1fd0",
@@ -1338,12 +1290,12 @@
    "last_sent": "2026-12-16"
   },
   "sol:W912CN-27-Q-A011|DEPT OF DEFENSE": {
-   "notice_id": "5a1db97a971e47fabe67c65dd72292d9",
+   "notice_id": "d5494dbbcd6b471ba10e02389d52dea6",
    "title": "USAG-HI Information Technology Automation Management Support Services",
-   "deadline": "2026-12-29T18:00:00+00:00",
+   "deadline": "2027-01-05T18:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-17",
-   "last_sent": "2026-12-19"
+   "last_sent": "2026-12-30"
   },
   "sol:W912CN27QA014|DEPT OF DEFENSE": {
    "notice_id": "a67b085ef1d64513a0ddf80426b1dda6",
