@@ -73,14 +73,6 @@
    "first_sent": "2026-12-24",
    "last_sent": "2026-12-24"
   },
-  "sol:140R4026R0021|INTERIOR, DEPARTMENT OF THE": {
-   "notice_id": "30829227e1be43cbb8ddbf537709616a",
-   "title": "D--IMT HDB Service IDIQ Contract",
-   "deadline": "2026-12-01T00:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-19"
-  },
   "sol:140RR027Q0070|INTERIOR, DEPARTMENT OF THE": {
    "notice_id": "24a746170fac4ca3904adff6c6cbbf8c",
    "title": "7A--Waterfall Renewal 2027",
@@ -177,14 +169,6 @@
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
   },
-  "sol:36C10B27Q0022|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "8bb8e802ff0944ccae0490abfead9c83",
-   "title": "6515--Methasoft Medication Dispensing System",
-   "deadline": "2026-12-01T19:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
-  },
   "sol:36C10B27Q0035|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "3499e632489f4e38a7fb6ec34317761f",
    "title": "DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI (VA-27-00011677)",
@@ -217,14 +201,6 @@
    "first_sent": "2026-12-04",
    "last_sent": "2026-12-08"
   },
-  "sol:36C10B27Q0134|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "b82d2efe145b4ca68c01a597a0fa130c",
-   "title": "DE01--Enterprise Service Desk (ESD) Managed Services (VA-27-00019920)",
-   "deadline": "2026-12-01T14:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-20",
-   "last_sent": "2026-11-25"
-  },
   "sol:36C10B27Q0135|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "7ca33cb238f948e58e942675e6cae33b",
    "title": "DA10--Health Services Portfolio Technical Management and Strategic Solutioning Support (HTMS)",
@@ -253,14 +229,6 @@
    "notice_id": "cfd2bb292b394e778a636a84f39ca4ef",
    "title": "DA10--IT Control and Material Weakness Remediation [TSS Re-compete] (VA-27-00001285)",
    "deadline": "2026-12-09T15:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-24",
-   "last_sent": "2026-11-25"
-  },
-  "sol:36C10B27Q0146|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "d22e979681a640708e7066f8c8894ab3",
-   "title": "5831--Vocera Service Agreement (VA-27-00015995)",
-   "deadline": "2026-12-01T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-25"
@@ -369,14 +337,6 @@
    "first_sent": "2026-12-23",
    "last_sent": "2026-12-23"
   },
-  "sol:36C25927Q0061|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "2844a59e27da407db5c5aac404bd35d7",
-   "title": "AI tool for Medication Reconciliation and Clinical Review",
-   "deadline": "2026-11-30T22:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-20",
-   "last_sent": "2026-11-20"
-  },
   "sol:36C26027Q0155|VETERANS AFFAIRS, DEPARTMENT OF": {
    "notice_id": "12bfd76fffd947eb870e330309d2cad9",
    "title": "DA01--V20 Federal EHR Integration for existing Methasoft software",
@@ -432,14 +392,6 @@
    "set_aside": "",
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-18"
-  },
-  "sol:622775913|DEPT OF DEFENSE": {
-   "notice_id": "dd56e987cefb470ea2f697f899386cd2",
-   "title": "ADAPTS IDIQ",
-   "deadline": "2026-11-30T21:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:622776016|DEPT OF DEFENSE": {
    "notice_id": "580ad6f374e94373a378d2f37dd416eb",
@@ -512,6 +464,14 @@
    "set_aside": "",
    "first_sent": "2026-11-18",
    "last_sent": "2026-11-24"
+  },
+  "sol:70Z03827QM0000002|HOMELAND SECURITY, DEPARTMENT OF": {
+   "notice_id": "68ad212f5d3d4890971be4c7884a5c92",
+   "title": "Closed Caption Television (CCTV) Maintenance",
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-31",
+   "last_sent": "2026-12-31"
   },
   "sol:7571TE27Q00078|HEALTH AND HUMAN SERVICES, DEPARTMENT OF": {
    "notice_id": "195e8490b262403aa36684d050b62d05",
@@ -609,14 +569,6 @@
    "first_sent": "2026-11-17",
    "last_sent": "2026-11-17"
   },
-  "sol:APEX|DEPT OF DEFENSE": {
-   "notice_id": "7858b4588f2347a78f3f7a2d58f66e7c",
-   "title": "RFI: Agile Platform for Expeditionary C2 (APEX)",
-   "deadline": "2026-11-30T22:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-18"
-  },
   "sol:BIOPEDEXIT_2026|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "bce0bd5da7f14aedbd6baa58f6c6faa2",
    "title": "Biometric Pedestrian Exit 2026",
@@ -666,12 +618,12 @@
    "last_sent": "2026-12-10"
   },
   "sol:CORHQ-26-Q-0481|FEDERAL DEPOSIT INSURANCE CORPORATION": {
-   "notice_id": "a0859a2386c14d0fb5f55d499a21164c",
+   "notice_id": "8f1d8ef45e1d4b10bf11d511bd1f2163",
    "title": "Riverbed Hardware and Software Maintenance for FDIC",
-   "deadline": "2027-01-11T17:00:00+00:00",
+   "deadline": "2027-01-13T17:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-12-23",
-   "last_sent": "2026-12-24"
+   "last_sent": "2026-12-31"
   },
   "sol:CORHQ-26-Q-0483|FEDERAL DEPOSIT INSURANCE CORPORATION": {
    "notice_id": "b388845543ed43c9adb564126c15f310",
@@ -736,14 +688,6 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-17",
    "last_sent": "2026-12-04"
-  },
-  "sol:F4FTAX6320AW01|DEPT OF DEFENSE": {
-   "notice_id": "e568076c88654440afea7574f2299477",
-   "title": "STK Renewal",
-   "deadline": "2026-12-01T19:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-24",
-   "last_sent": "2026-11-24"
   },
   "sol:FA300227RDSS4|DEPT OF DEFENSE": {
    "notice_id": "410adbee96db4119a3a44e0fa600cf2c",
@@ -833,14 +777,6 @@
    "first_sent": "2026-12-16",
    "last_sent": "2026-12-16"
   },
-  "sol:FA8612_RFI_AMCM_2027_0001|DEPT OF DEFENSE": {
-   "notice_id": "1398a352e7a844f998eeeb7e2c9e3f57",
-   "title": "Automated Mission Communication Manager Request for Information (RFI)",
-   "deadline": "2026-12-01T04:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
-  },
   "sol:FA8771-26-S-C0001|DEPT OF DEFENSE": {
    "notice_id": "d20c77bbe5944d67aa2c07a2ce36dde0",
    "title": "Department of the Air Force Business and Enterprise Systems (BES) Commercial Solutions Opening (CSO)",
@@ -904,14 +840,6 @@
    "set_aside": "",
    "first_sent": "2026-12-08",
    "last_sent": "2026-12-18"
-  },
-  "sol:HM047627-MERCURY|DEPT OF DEFENSE": {
-   "notice_id": "7714b6b4d23f4626b58cbda748f91db7",
-   "title": "Mercury Draft Solicitation",
-   "deadline": "2026-12-01T17:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-16",
-   "last_sent": "2026-11-16"
   },
   "sol:HM047627ARGOS|DEPT OF DEFENSE": {
    "notice_id": "1c62d271038845daab8a6fbc722f8497",
@@ -1168,6 +1096,14 @@
    "set_aside": "",
    "first_sent": "2026-12-15",
    "last_sent": "2026-12-15"
+  },
+  "sol:PANMCC-26-P-0000-045671|DEPT OF DEFENSE": {
+   "notice_id": "68d1f48589dd484d97358c8e8c5aa551",
+   "title": "Call Center Services - Extended Hours",
+   "deadline": "2027-01-06T15:00:00+00:00",
+   "set_aside": "SBA",
+   "first_sent": "2026-12-31",
+   "last_sent": "2026-12-31"
   },
   "sol:PANRSA27P000001|DEPT OF DEFENSE": {
    "notice_id": "d42cc82803064a10a68625d59c824d29",
