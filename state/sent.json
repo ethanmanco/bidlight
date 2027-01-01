@@ -34,12 +34,12 @@
    "last_sent": "2026-11-18"
   },
   "sol:1240LT27Q0037|AGRICULTURE, DEPARTMENT OF": {
-   "notice_id": "a30801bbc4ca4d518a1767c6b7d58fbe",
+   "notice_id": "636d16b72a764420a2833ab8e52614e3",
    "title": "Boise National Forest Lowman Office Accessibility Upgrades",
-   "deadline": "2027-01-15T12:00:00+00:00",
+   "deadline": "2027-01-16T00:00:00+00:00",
    "set_aside": "SBA",
    "first_sent": "2026-12-08",
-   "last_sent": "2026-12-08"
+   "last_sent": "2027-01-01"
   },
   "sol:1301381741|DEPT OF DEFENSE": {
    "notice_id": "cf7f1ebcc82c4878bcabd938bb1f5c91",
@@ -56,14 +56,6 @@
    "set_aside": "",
    "first_sent": "2026-11-16",
    "last_sent": "2026-11-16"
-  },
-  "sol:1333MG27Q0002|COMMERCE, DEPARTMENT OF": {
-   "notice_id": "68cdbc02972e4a4699f4f486d18dddb2",
-   "title": "GeoJobe Software with Training and Support",
-   "deadline": "2026-12-02T18:00:00+00:00",
-   "set_aside": "SBA",
-   "first_sent": "2026-11-19",
-   "last_sent": "2026-11-19"
   },
   "sol:140D0427Q0887|INTERIOR, DEPARTMENT OF THE": {
    "notice_id": "03fe5362075e4a9dbdc2a2b90f547028",
@@ -229,14 +221,6 @@
    "notice_id": "cfd2bb292b394e778a636a84f39ca4ef",
    "title": "DA10--IT Control and Material Weakness Remediation [TSS Re-compete] (VA-27-00001285)",
    "deadline": "2026-12-09T15:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-24",
-   "last_sent": "2026-11-25"
-  },
-  "sol:36C10B27Q0147|VETERANS AFFAIRS, DEPARTMENT OF": {
-   "notice_id": "cb52298a58dc4971af56bdd5fe2b3a76",
-   "title": "7A21--Clinical Monitoring and Intervention Software Solution (VA-27-00005400)(VA-27-00004276)",
-   "deadline": "2026-12-02T16:00:00+00:00",
    "set_aside": "",
    "first_sent": "2026-11-24",
    "last_sent": "2026-11-25"
@@ -456,14 +440,6 @@
    "set_aside": "",
    "first_sent": "2026-12-02",
    "last_sent": "2026-12-02"
-  },
-  "sol:70US0927RFI0002|HOMELAND SECURITY, DEPARTMENT OF": {
-   "notice_id": "64100a07b58d4f09a650f59b2f94c98a",
-   "title": "Operational Video Capability (OVC) Support Services for the United States Secret Service",
-   "deadline": "2026-12-02T12:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-18",
-   "last_sent": "2026-11-24"
   },
   "sol:70Z03827QM0000002|HOMELAND SECURITY, DEPARTMENT OF": {
    "notice_id": "68ad212f5d3d4890971be4c7884a5c92",
@@ -984,14 +960,6 @@
    "set_aside": "SBA",
    "first_sent": "2026-11-18",
    "last_sent": "2026-12-08"
-  },
-  "sol:N0017327Q5806|DEPT OF DEFENSE": {
-   "notice_id": "a1188367f9664459a43ab162af2d1fd0",
-   "title": "Dell Computer, Laptops, Server",
-   "deadline": "2026-12-02T16:00:00+00:00",
-   "set_aside": "",
-   "first_sent": "2026-11-25",
-   "last_sent": "2026-11-25"
   },
   "sol:N0017827Q6629|DEPT OF DEFENSE": {
    "notice_id": "3fe0a16f22b74d6696cdcfc219d9eb8c",
